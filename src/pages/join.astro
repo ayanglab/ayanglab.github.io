@@ -1,0 +1,150 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+
+const phdScholarships = [
+  { name: "President's PhD Scholarship Scheme (Imperial College London)", href: 'http://www.imperial.ac.uk/study/pg/fees-and-funding/scholarships/presidents-phd-scholarships/', note: 'Fall 2026 entry' },
+  { name: 'Royal Commission 1851 Industrial Fellowships', href: 'https://royalcommission1851.org/fellowships/industrial-fellowships' },
+  { name: 'China Scholarship Council (CSC)', href: 'https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/csc/' },
+  { name: 'Imperial Marshall Scholarship (USA)', href: 'https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/ims/' },
+  { name: 'Conicyt-Imperial Scholarship (Chile)', href: 'https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/conicyt-imperial-scholarship/' },
+  { name: 'Commonwealth PhD Scholarship (Least Developed & Fragile States)', href: 'https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-fragile-states/', note: 'Eligible countries only' },
+  { name: 'Commonwealth Split-site Scholarship', href: 'https://cscuk.fcdo.gov.uk/scholarships/commonwealth-split-site-scholarships-for-low-and-middle-income-countries/', note: 'Eligible countries only' },
+  { name: 'All Imperial Scholarship Schemes', href: 'https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/' },
+];
+
+const postdocFellowships = [
+  { name: 'Royal Commission 1851 Research Fellowships', href: 'https://royalcommission1851.org/fellowships/research-fellowships' },
+  { name: 'Imperial College Research Fellowships (ICRF)', href: 'https://www.imperial.ac.uk/research-and-innovation/research-office/funder-information/research-fellowships/icrf/' },
+  { name: 'Eric and Wendy Schmidt AI in Science Postdoctoral Fellow', href: 'https://www.imperial.ac.uk/news/240936/schmidt-futures-selects-imperial-148m-initiative/' },
+  { name: 'Leverhulme Trust Early Career Fellowships', href: 'https://www.leverhulme.ac.uk/early-career-fellowships' },
+  { name: 'Marie Skłodowska-Curie Postdoctoral Fellowships', href: 'https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships' },
+  { name: 'British Council Women in STEM Fellowship', href: 'https://www.imperial.ac.uk/admin-services/international-relations/bcstemeaf/' },
+  { name: 'HFSP Postdoctoral Fellowships', href: 'https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships' },
+];
+---
+
+<Layout title="Join Us" description="PhD positions, studentships, postdoctoral fellowships, and MRes opportunities at A Yang Lab.">
+  <section class="wrap max-w-[1040px] py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="Open positions"
+      title="PhD, postdoc, and MRes opportunities"
+      description="We are always glad to hear from independent researchers interested in medical imaging AI and digital healthcare."
+    />
+
+    <!-- CURRENT VACANCY STATUS -->
+    <div class="mt-10 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-6 py-4">
+      <p class="font-mono text-[13px] text-[var(--ink)]">
+        Current status: <span class="text-[var(--muted)]">No funded RA / PDRA openings now. PhD scholarship candidates (Fall 2026) and independent postdoc fellowship proposals are welcome.</span>
+      </p>
+    </div>
+
+    <!-- CALL FOR PHD -->
+    <div class="mt-8 border border-[var(--line)] rounded-[2px] bg-[var(--surface)] p-8 sm:p-10">
+      <p class="font-mono text-[13px] text-[var(--accent)]">PhD admissions · Fall 2026</p>
+      <h2 class="font-display mt-2 text-[30px] font-medium text-[var(--ink)]">Criteria and expectations</h2>
+      <p class="mt-4 max-w-[65ch] text-[16px] leading-relaxed text-[var(--ink-secondary)]">
+        Applications for Fall 2025 are closed. We are considering up to two new PhD students for Fall 2026 (including a President's PhD Studentship awardee). Please read our <a href="/values/" class="ed-link">Lab Values</a> before contacting Dr. Guang Yang.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 gap-6 border-t border-[var(--line)] pt-8 sm:grid-cols-3">
+        <div>
+          <p class="font-mono text-[13px] text-[var(--ink)]">01 · Research foundation</p>
+          <p class="mt-2 text-[15px] leading-relaxed text-[var(--muted)]">
+            Prior experience in programming, reading and writing scientific papers, and statistical foundations.
+          </p>
+        </div>
+        <div>
+          <p class="font-mono text-[13px] text-[var(--ink)]">02 · Independence</p>
+          <p class="mt-2 text-[15px] leading-relaxed text-[var(--muted)]">
+            Self-motivated ownership of your research direction; the PI acts as a mentor and resource.
+          </p>
+        </div>
+        <div>
+          <p class="font-mono text-[13px] text-[var(--ink)]">03 · Collaboration</p>
+          <p class="mt-2 text-[15px] leading-relaxed text-[var(--muted)]">
+            Open, honest communication — you work with the PI as a colleague, not for the PI.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 border-t border-[var(--line)] pt-6 text-[15px] leading-relaxed text-[var(--muted)] space-y-2">
+        <p class="font-mono text-[13px] text-[var(--ink)]">Peculiar facts at AYL</p>
+        <p>• No fixed publication quota is required for your PhD viva — this depends on your career plan.</p>
+        <p>• A UK PhD typically takes 3.5 years; we encourage new chapters after 4 years and welcome fresh perspectives.</p>
+        <p>• Strong respect for personal life, privacy, and mental well-being.</p>
+      </div>
+
+      <div class="mt-8 border-t border-[var(--line)] pt-6 text-[15px] leading-relaxed text-[var(--muted)] space-y-2">
+        <p class="font-mono text-[13px] text-[var(--ink)]">Programme details, fees &amp; prerequisites</p>
+        <p>
+          Before reaching out, please review the{' '}
+          <a href="https://www.imperial.ac.uk/bioengineering/study/postgraduate-research/doctoral/" target="_blank" rel="noreferrer" class="ed-link">Bioengineering PhD programme</a>,{' '}
+          <a href="https://www.imperial.ac.uk/students/fees-and-funding/" target="_blank" rel="noreferrer" class="ed-link">tuition fees &amp; London living costs</a>,{' '}
+          <a href="https://www.imperial.ac.uk/bioengineering/study/postgraduate-research/doctoral/funding/" target="_blank" rel="noreferrer" class="ed-link">Bioengineering funding</a>,{' '}
+          <a href="https://www.imperial.ac.uk/study/fees-and-funding/other-funding-sources/external-scholarships/" target="_blank" rel="noreferrer" class="ed-link">external scholarships</a>, and ensure you meet Imperial's{' '}
+          <a href="https://www.imperial.ac.uk/bioengineering/study/postgraduate-research/doctoral/apply/" target="_blank" rel="noreferrer" class="ed-link">application and entry prerequisites</a>.
+        </p>
+      </div>
+    </div>
+
+    <!-- SCHOLARSHIPS & FELLOWSHIPS -->
+    <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+      <div class="ed-card p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">PhD studentships</p>
+        <h3 class="font-display mt-2 text-[26px] font-medium text-[var(--ink)]">Funding schemes</h3>
+        <ul class="mt-6 divide-y divide-[var(--line)]">
+          {phdScholarships.map((s) => (
+            <li class="py-3.5 first:pt-0 last:pb-0">
+              <a href={s.href} target="_blank" rel="noreferrer" class="text-[15px] font-medium text-[var(--ink)] transition-colors hover:text-[var(--accent)]">
+                {s.name} ↗
+              </a>
+              {s.note && <p class="mt-0.5 font-mono text-[12px] text-[var(--muted)]">{s.note}</p>}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="ed-card p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">Postdoctoral fellowships</p>
+        <h3 class="font-display mt-2 text-[26px] font-medium text-[var(--ink)]">Supported applications</h3>
+        <p class="mt-2 text-[14px] text-[var(--muted)]">Share your research proposal and we will actively support your fellowship application.</p>
+        <ul class="mt-5 divide-y divide-[var(--line)]">
+          {postdocFellowships.map((f) => (
+            <li class="py-3.5 first:pt-0 last:pb-0">
+              <a href={f.href} target="_blank" rel="noreferrer" class="text-[15px] font-medium text-[var(--ink)] transition-colors hover:text-[var(--accent)]">
+                {f.name} ↗
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <!-- MRES & COLLABORATIONS -->
+    <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+      <div class="ed-card p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">Masters programmes</p>
+        <h3 class="font-display mt-2 text-[26px] font-medium text-[var(--ink)]">MRes Bioengineering and MSc AI</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-[var(--muted)]">
+          Explore our MRes Bioengineering projects (2026–2027 round) and the Imperial MSc in Artificial Intelligence Applications and Innovation.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-5 text-[14px]">
+          <a href="https://www.imperial.ac.uk/bioengineering/study/postgraduate-research/mres-bioengineering/projects/" target="_blank" rel="noreferrer" class="ed-link">MRes projects ↗</a>
+          <a href="https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/" target="_blank" rel="noreferrer" class="ed-link">MSc AI Innovation ↗</a>
+        </div>
+      </div>
+
+      <div class="ed-card p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">Collaborations</p>
+        <h3 class="font-display mt-2 text-[26px] font-medium text-[var(--ink)]">Academic and clinical partners</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-[var(--muted)]">
+          We welcome collaborations on UKRI Networking grants, ERC Horizon Europe, NSFC, Royal Society, and clinical NHS partnerships.
+        </p>
+        <div class="mt-5 text-[14px]">
+          <a href="https://www.imperial.ac.uk/people/g.yang" target="_blank" rel="noreferrer" class="ed-link">Contact Dr. Guang Yang ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,106 @@
+[
+  {
+    "title": "ELEC70121 - Trustworthy Artificial Intelligence in Medical Imaging (2025-now)",
+    "lines": [
+      "This course explores AI in medical imaging, covering key technologies, ethics, and real-world applications. Through interactive learning, students gain skills to develop fair, safe, and effective AI solutions for healthcare.",
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/",
+      "Module leader:",
+      "Dr Guang Yang (g.yang@imperial.ac.uk)",
+      "WCTIH-612A - I-X Level 6; WCTIH-612B - I-X Level 6",
+      "2026 spring schedule: TBD"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/",
+        "href": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/"
+      }
+    ]
+  },
+  {
+    "title": "BIOE60008/70036 - Image Processing (2025-now)",
+    "lines": [
+      "One of the challenges of a course on image processing is the very high rate at which the field is evolving. Another is to provide educational content in such a way that students who have come either from engineering or biological sciences can find a way to make connections with ideas they have met before, or to concepts which they will meet elsewhere in one of the many streams of the Bioengineering department.",
+      "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+      "Lecturers:",
+      "Prof Anil A Bharath",
+      "Dr Guang Yang",
+      "2026 spring schedule: TBD"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+        "href": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/"
+      }
+    ]
+  },
+  {
+    "title": "BIOE70074 - MSc Journal Club (2025-now)",
+    "lines": [
+      "This is the cohort module, in which we will read exciting papers in the fields of computational bioengineering together.",
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/",
+      "Module leader:",
+      "Dr Guang Yang (g.yang@imperial.ac.uk)",
+      "RSM- G01",
+      "2026 spring schedule: TBD",
+      "Module GTA: TBD"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/applications-innovation/",
+        "href": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/biomedical-engineering-computational/"
+      }
+    ]
+  },
+  {
+    "title": "OE60008/70036 - Image Processing (2024-2025)",
+    "lines": [
+      "One of the challenges of a course on image processing is the very high rate at which the field is evolving. Another is to provide educational content in such a way that students who have come either from engineering or biological sciences can find a way to make connections with ideas they have met before, or to concepts which they will meet elsewhere in one of the many streams of the Bioengineering department.",
+      "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+      "Lecturers:",
+      "Prof Anil A Bharath",
+      "Dr Guang Yang",
+      "RSM-131 - Sutton Lecture Theatre"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+        "href": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/"
+      }
+    ]
+  },
+  {
+    "title": "BIOE70074 - MSc Journal Club (2023-2024)",
+    "lines": [
+      "This is the cohort module, in which we will read exciting papers in the fields of computational bioengineering together.",
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/biomedical-engineering-computational/",
+      "Module leader:",
+      "Dr Guang Yang (g.yang@imperial.ac.uk)",
+      "Module GTA:",
+      "Miss Xiaodan Xing (x.xing@imperial.ac.uk)",
+      "RSM-303"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/biomedical-engineering-computational/",
+        "href": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/biomedical-engineering-computational/"
+      }
+    ]
+  },
+  {
+    "title": "BIOE60008/70036 - Image Processing (2023-2024)",
+    "lines": [
+      "One of the challenges of a course on image processing is the very high rate at which the field is evolving. Another is to provide educational content in such a way that students who have come either from engineering or biological sciences can find a way to make connections with ideas they have met before, or to concepts which they will meet elsewhere in one of the many streams of the Bioengineering department.",
+      "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+      "Lecturers:",
+      "Prof Anil A Bharath",
+      "Dr Guang Yang",
+      "RSM-228 - Bagrit Lecture Theatre"
+    ],
+    "links": [
+      {
+        "label": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/",
+        "href": "https://www.imperial.ac.uk/study/courses/undergraduate/biomedical-engineering/"
+      }
+    ]
+  }
+]

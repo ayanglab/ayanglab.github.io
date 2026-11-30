@@ -1,0 +1,229 @@
+{
+  "bibbaseUrl": "https://bibbase.org/service/mendeley/d5b9f595-4104-33d2-b640-e84dee1b7ded?jsonp=1&showSearch=true&titleLinks=true&bibbaseLink=false",
+  "featuredHighlights": [
+    {
+      "title": "On the caveats of AI autophagy",
+      "subtitle": "When AI Eats Itself",
+      "summary": "Generative artificial intelligence (AI) technologies and large models are producing realistic outputs across various domains, such as images, text, speech and music. Creating these advanced generative models requires significant resources, particularly large and high-quality datasets. To minimize training expenses, many algorithm developers use data created by the models themselves as a cost-effective training solution. However, not all synthetic data effectively improve model performance, necessitating a strategic balance in the use of real versus synthetic data to optimize outcomes. Currently, the previously well-controlled integration of real and synthetic data is becoming uncontrollable. The widespread and unregulated dissemination of synthetic data online leads to the contamination of datasets traditionally compiled through web scraping, now mixed with unlabelled synthetic data. This trend, known as the AI autophagy phenomenon, suggests a future where generative AI systems may increasingly consume their own outputs without discernment, raising concerns about model performance, reliability and ethical implications. What will happen if generative AI continuously consumes itself without discernment? What measures can we take to mitigate the potential adverse effects? To address these research questions, this Perspective examines the existing literature, delving into the consequences of AI autophagy, analysing the associated risks and exploring strategies to mitigate its impact. Our aim is to provide a comprehensive perspective on this phenomenon advocating for a balanced approach that promotes the sustainable development of generative AI technologies in the era of large models.",
+      "image": "/img/AIAutophagy3.webp",
+      "links": [
+        {
+          "label": "More Info",
+          "href": "https://www.nature.com/articles/s42256-025-00984-1"
+        }
+      ]
+    },
+    {
+      "title": "Real-Time Non-Invasive Imaging and Detection of Spreading Depolarizations through EEG",
+      "subtitle": "",
+      "summary": "",
+      "image": "/img/JBHI24.webp",
+      "links": [
+        {
+          "label": "Real-Time Non-Invasive Imaging and Detection of Spreading Depolarizations through EEG",
+          "href": "https://ieeexplore.ieee.org/abstract/document/10448529/"
+        }
+      ]
+    },
+    {
+      "title": "Amelioration of Alzheimer’s Disease Pathology by Mitophagy Inducers Identified via Machine Learning and a Cross-Species Workflow",
+      "subtitle": "",
+      "summary": "Scientists (Dr Guang Yang and Zhangming Niu) at Imperial College London, UK and MindRank AI in Hangzhou, China, used predictive algorithms informed by machine learning to identify molecules capable of promoting the degradation of damaged mitochondria, a process known as mitophagy. Their virtual screen yielded a list of 18 compounds. Working with gerontologist Prof Evandro Fang at the University of Oslo and pharmacologist Prof Jia-Hong Lu at the University of Macau, the group then used human cells, worms and mice to winnow this list down to two drug candidates, both of which target a protein called PINK1 — an important mediator of mitochondrial quality control. Late last year, the researchers showed how the drugs helped to improve memory in worm and mouse models of Alzheimer’s disease.",
+      "image": "/img/WechatIMG181.webp",
+      "links": [
+        {
+          "label": "More Info",
+          "href": "https://www.nature.com/articles/s41684-022-00932-1"
+        }
+      ]
+    },
+    {
+      "title": "Deep Learning for Detection of Myocardial Scar Tissue",
+      "subtitle": "",
+      "summary": "\"This study is another important step toward gadolinium-based contrast agent–free cardiac imaging and complements other native techniques such as T1- and T1-rho mapping, feature tracking, and the recently described, highly interesting approach by Baessler et al who studied the ability of texture analysis or radiomics to detect the presence and extent of left ventricle myocardial scar tissue from a single end-diastolic cine imaging frame. It is likely that a combination of both methods—deep learning analysis of cardiac motion as described in the present study as well as analysis of subtle differences in left ventricle myocardial texture—can lead to even better results on a patient level. The authors are also to be commended for making their source code freely available for other investigators.” — by Prof. Tim Leiner",
+      "image": "/img/RBHT_Showcase_Poster_GY_2019.webp",
+      "links": [
+        {
+          "label": "More Info",
+          "href": "https://pubs.rsna.org/doi/full/10.1148/radiol.2019182304"
+        }
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Deep Learning Using TensorLayer",
+      "href": "https://www.amazon.cn/dp/B079HQ6TV7",
+      "image": "/img/Book1.webp"
+    },
+    {
+      "title": "MICCAI STACOM 2017",
+      "href": "https://link.springer.com/book/10.1007/978-3-319-75541-0",
+      "image": "/img/Book2.webp"
+    },
+    {
+      "title": "MIUA 2022",
+      "href": "https://link.springer.com/book/10.1007/978-3-031-12053-4",
+      "image": "/img/Book3.webp"
+    },
+    {
+      "title": "Trustworthy AI in Cancer Imaging (Springer)",
+      "href": "https://link.springer.com/book/10.1007/978-3-031-89963-8",
+      "image": "/img/Book_TrustworthyAI_CancerImaging.webp"
+    }
+  ],
+  "bookChapters": [
+    {
+      "title": "Left Atrial Scarring Segmentation from Delayed-Enhancement Cardiac MRI Images: A Deep Learning Approach",
+      "publisher": "Cardiovascular Imaging and Image Analysis · CRC Press",
+      "image": "/img/BookC1.webp",
+      "href": "https://www.taylorfrancis.com/chapters/edit/10.1201/9780429441493-6/left-atrial-scarring-segmentation-delayed-enhancement-cardiac-mri-images-deep-learning-approach-guang-yang-xiahai-zhuang-habib-khan-eva-nyktari-shouvik-haldar-lei-li-rick-wage-xujiong-ye-greg-slabaugh-raad-mohiaddin-tom-wong-jennifer-keegan-david-firmin"
+    },
+    {
+      "title": "Generative Adversarial Network Powered Fast Magnetic Resonance Imaging—Comparative Study and New Perspectives",
+      "publisher": "Generative Adversarial Learning: Architectures and Applications · Springer",
+      "image": "/img/BookC2.webp",
+      "href": "https://link.springer.com/chapter/10.1007/978-3-030-91390-8_13"
+    },
+    {
+      "title": "Ageing and Alzheimer's Disease",
+      "publisher": "Artificial Intelligence in Medicine · Springer Reference",
+      "image": "/img/BookC3.webp",
+      "href": "https://link.springer.com/referenceworkentry/10.1007/978-3-030-58080-3_74-1"
+    }
+  ],
+  "journalCovers": [
+    {
+      "title": "AI-Based Reconstruction for Fast MRI—A Systematic Review and Meta-Analysis",
+      "href": "https://ieeexplore.ieee.org/abstract/document/9703109",
+      "image": "/img/proceedings_of_the_ieee_cover_feb_2022.webp"
+    },
+    {
+      "title": "Physiologically Personalized Coronary Blood Flow Model to Improve The Estimation of Noninvasive Fractional Flow Reserve",
+      "href": "https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15363",
+      "image": "/img/MP.webp"
+    }
+  ],
+  "showcases": [
+    {
+      "title": "Royal Brompton & Harefield Research Showcase 2020",
+      "image": "/img/RBHT_Showcase_Poster_GY_2020.webp"
+    },
+    {
+      "title": "Brain Tumour Segmentation Showcase",
+      "image": "/img/BrainTumourSegmentation.webp"
+    },
+    {
+      "title": "Medical Image Segmentation Showcase",
+      "image": "/img/MedicalImageSegmentation.webp"
+    },
+    {
+      "title": "Late Gadolinium Enhancement (LGE) MRI Segmentation",
+      "image": "/img/LGEMRISegmentation.webp"
+    }
+  ],
+  "posters": [
+    {
+      "title": "WACV 2025 — Research Poster",
+      "image": "/img/WACV25.webp"
+    },
+    {
+      "title": "MICCAI 2024 — Research Poster I",
+      "image": "/img/MICCAI24.webp"
+    },
+    {
+      "title": "MICCAI 2024 — Research Poster II",
+      "image": "/img/MICCAI24_2.webp"
+    },
+    {
+      "title": "SPIE Medical Imaging 2024 — Research Poster",
+      "image": "/img/SPIE24.webp"
+    },
+    {
+      "title": "WACV 2024 — Research Poster",
+      "image": "/img/WACV24.webp"
+    },
+    {
+      "title": "MICCAI 2022 — Xiaodan Xing",
+      "image": "/img/MICCAI_2022_XDX.webp"
+    },
+    {
+      "title": "MICCAI 2022 — Jiahao Huang",
+      "image": "/img/MICCAI_2022_JHH.webp"
+    },
+    {
+      "title": "MICCAI 2022 — Michael Tänzer",
+      "image": "/img/MICCAI_2022_MT.webp"
+    },
+    {
+      "title": "MIUA 2022 — Research Poster",
+      "image": "/img/MIUA_2022_HL.webp"
+    },
+    {
+      "title": "IEEE EMBC 2022 — Jiahao Huang",
+      "image": "/img/EMBC_2022_JHH.webp"
+    },
+    {
+      "title": "Cardiovascular Imaging — Research Poster",
+      "image": "/img/WeixunPoster.webp"
+    }
+  ],
+  "selectedPapers": [
+    {
+      "year": "2025",
+      "venue": "Nature Machine Intelligence",
+      "title": "On the caveats of AI autophagy",
+      "authors": "X. Xing, F. Shi, J. Huang, Y. Wu, Y. Nan, S. Zhang, Y. Fang, M. Roberts, C.-B. Schönlieb, J. Del Ser, G. Yang",
+      "href": "https://www.nature.com/articles/s42256-025-00984-1"
+    },
+    {
+      "year": "2024",
+      "venue": "Medical Image Analysis",
+      "title": "Fuzzy Attention Neural Network to Tackle Discontinuity in Airway Segmentation",
+      "authors": "Y. Nan, J. Del Ser, Z. Tang, P. Tang, X. Xing, Y. Fang, F. Herrera, W. Pedrycz, S. Walsh, G. Yang",
+      "href": "https://ieeexplore.ieee.org/document/10129972"
+    },
+    {
+      "year": "2022",
+      "venue": "Proceedings of the IEEE (Cover Article)",
+      "title": "AI-Based Reconstruction for Fast MRI — A Systematic Review and Meta-Analysis",
+      "authors": "Y. Chen, C.-B. Schönlieb, P. Liò, T. Leiner, P. L. Dragotti, G. Wang, D. Rueckert, D. Firmin, G. Yang",
+      "href": "https://ieeexplore.ieee.org/abstract/document/9703109"
+    },
+    {
+      "year": "2022",
+      "venue": "Nature Biomedical Engineering",
+      "title": "Amelioration of Alzheimer’s Disease Pathology by Mitophagy Inducers Identified via Machine Learning and a Cross-Species Workflow",
+      "authors": "C. Xie, X.-X. Zhuang, Z. Niu, R. Ai, S. Lautrup, S. Zheng, Y. Jiang, R. Han, T. S. Gupta, S. Cao, M. J. Lagartos-Donate, C.-Z. Cai, L.-M. Xie, D. Caponio, W.-W. Wang, T. Schmauck-Medina, J. Zhang, H.-L. Wang, G. Lou, X. Xiao, W. Zheng, K. Palikaras, G. Yang, K. A. Caldwell, G. A. Caldwell, H.-M. Shen, H. Nilsen, J.-H. Lu, E. F. Fang",
+      "href": "https://www.nature.com/articles/s41551-021-00819-5"
+    },
+    {
+      "year": "2022",
+      "venue": "Information Fusion",
+      "title": "Unbox the Black-Box for the Medical Explainable AI via Multi-Modal and Multi-Centre Data Fusion: A Mini-Review, Two Showcases and Beyond",
+      "authors": "G. Yang, Q. Ye, J. Xia",
+      "href": "https://www.sciencedirect.com/science/article/pii/S1566253521001597"
+    },
+    {
+      "year": "2022",
+      "venue": "Medical Physics (Cover Article)",
+      "title": "Physiologically Personalized Coronary Blood Flow Model to Improve the Estimation of Noninvasive Fractional Flow Reserve",
+      "authors": "Y. Zhang, G. Yang, et al.",
+      "href": "https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15363"
+    },
+    {
+      "year": "2019",
+      "venue": "Radiology",
+      "title": "Deep Learning for Detection of Myocardial Scar Tissue (Goodbye to Gadolinium?)",
+      "authors": "G. Yang, et al.",
+      "href": "https://pubs.rsna.org/doi/full/10.1148/radiol.2019182304"
+    },
+    {
+      "year": "2018",
+      "venue": "IEEE Transactions on Medical Imaging",
+      "title": "DAGAN: Deep De-Aliasing Generative Adversarial Networks for Fast Compressed Sensing MRI Reconstruction",
+      "authors": "G. Yang, S. Yu, H. Dong, G. Slabaugh, P. L. Dragotti, X. Ye, F. Liu, S. Arridge, J. Keegan, Y. Guo, D. Firmin",
+      "href": "https://ieeexplore.ieee.org/abstract/document/8233175/"
+    }
+  ]
+}

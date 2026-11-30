@@ -1,0 +1,56 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-28 border-t border-[var(--line)] bg-[var(--bg-alt)]">
+  <div class="wrap py-16">
+    <div class="grid grid-cols-1 gap-12 md:grid-cols-12">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3">
+          <img src="/img/YanglabLogo55.webp" alt="A Yang Lab" class="brand-logo h-8 w-auto object-contain" />
+          <div>
+            <p class="text-[15px] font-semibold text-[var(--ink)]">A Yang Lab (AYL)</p>
+            <p class="text-[13px] text-[var(--muted)]">Department of Bioengineering &amp; Imperial-X</p>
+          </div>
+        </div>
+        <p class="mt-4 max-w-md text-[15px] leading-relaxed text-[var(--muted)]">
+          AI-driven medical imaging, biomedical data analysis, and translational healthcare research at White City Campus, Imperial College London.
+        </p>
+        <p class="mt-6 font-mono text-[13px] text-[var(--muted)]">
+          © {year} A Yang Lab · www.yanglab.fyi
+        </p>
+      </div>
+
+      <div class="md:col-span-2">
+        <h3 class="text-[13px] font-medium text-[var(--ink)]">Research</h3>
+        <ul class="mt-4 space-y-2.5 text-[14px] text-[var(--muted)]">
+          <li><a href="/research/" class="transition-colors hover:text-[var(--ink)]">Programs &amp; grants</a></li>
+          <li><a href="/publications/" class="transition-colors hover:text-[var(--ink)]">Publications</a></li>
+          <li><a href="/challenges/" class="transition-colors hover:text-[var(--ink)]">AIIB challenges</a></li>
+          <li><a href="/imaging/" class="transition-colors hover:text-[var(--ink)]">MRI tutorial</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <h3 class="text-[13px] font-medium text-[var(--ink)]">Laboratory</h3>
+        <ul class="mt-4 space-y-2.5 text-[14px] text-[var(--muted)]">
+          <li><a href="/team/" class="transition-colors hover:text-[var(--ink)]">People</a></li>
+          <li><a href="/values/" class="transition-colors hover:text-[var(--ink)]">Lab values</a></li>
+          <li><a href="/news/" class="transition-colors hover:text-[var(--ink)]">News &amp; talks</a></li>
+          <li><a href="/join/" class="transition-colors hover:text-[var(--ink)]">Open positions</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3">
+        <h3 class="text-[13px] font-medium text-[var(--ink)]">Connect</h3>
+        <ul class="mt-4 space-y-2.5 text-[14px] text-[var(--muted)]">
+          <li><a href="https://www.imperial.ac.uk/people/g.yang" target="_blank" rel="noreferrer" class="transition-colors hover:text-[var(--ink)]">Imperial profile ↗</a></li>
+          <li><a href="https://github.com/ayanglab" target="_blank" rel="noreferrer" class="transition-colors hover:text-[var(--ink)]">GitHub ↗</a></li>
+          <li><a href="https://scholar.google.com/citations?user=ZfzEFpsAAAAJ&hl=en" target="_blank" rel="noreferrer" class="transition-colors hover:text-[var(--ink)]">Google Scholar ↗</a></li>
+          <li><a href="https://twitter.com/gyangMedIA" target="_blank" rel="noreferrer" class="transition-colors hover:text-[var(--ink)]">Twitter / X ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/gyangmedia/" target="_blank" rel="noreferrer" class="transition-colors hover:text-[var(--ink)]">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>

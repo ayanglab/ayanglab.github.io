@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Yang Lab — Full Bibliography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ayl-theme');
+          document.documentElement.setAttribute('data-theme', saved === 'dark' ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+      window.addEventListener('message', function (e) {
+        if (e.data && e.data.type === 'ayl-theme' && (e.data.theme === 'light' || e.data.theme === 'dark')) {
+          document.documentElement.setAttribute('data-theme', e.data.theme);
+        }
+      });
+    </script>
+    <style>
+      :root,
+      [data-theme="light"] {
+        --bg: #ffffff;
+        --bg-alt: #f7f8fa;
+        --ink: #111315;
+        --ink-sec: #343a42;
+        --muted: #5a6270;
+        --line: rgba(17, 19, 21, 0.12);
+        --line-strong: rgba(17, 19, 21, 0.25);
+        --accent: #0e7490;
+      }
+
+      [data-theme="dark"] {
+        --bg: #151a20;
+        --bg-alt: #0e1114;
+        --ink: #f1f3f5;
+        --ink-sec: #c9d1d9;
+        --muted: #8b95a5;
+        --line: rgba(241, 243, 245, 0.12);
+        --line-strong: rgba(241, 243, 245, 0.25);
+        --accent: #22b8cf;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg) !important;
+        color: var(--ink-sec) !important;
+        font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif !important;
+        font-size: 14px !important;
+        line-height: 1.65 !important;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        padding: 20px 24px 32px !important;
+      }
+
+      /* Clean BibBase overrides */
+      #bibbase_header {
+        background: transparent !important;
+        border-bottom: 1px solid var(--line) !important;
+        padding-bottom: 14px !important;
+        margin-bottom: 18px !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 10px !important;
+      }
+
+      #bibbase_header a,
+      .bibbase_paper a,
+      .bibbase_link {
+        color: var(--accent) !important;
+        text-decoration: none !important;
+        font-weight: 500 !important;
+      }
+
+      #bibbase_header a:hover,
+      .bibbase_paper a:hover {
+        text-decoration: underline !important;
+      }
+
+      #bibbase_search,
+      .bibbase_search {
+        margin: 0 0 16px 0 !important;
+      }
+
+      #bibbase_search input,
+      .bibbase_search input,
+      input[type="text"],
+      input[type="search"] {
+        width: 100% !important;
+        max-width: 420px !important;
+        height: 38px !important;
+        background: var(--bg-alt) !important;
+        color: var(--ink) !important;
+        border: 1px solid var(--line-strong) !important;
+        border-radius: 2px !important;
+        padding: 0 12px !important;
+        font-family: "IBM Plex Sans", sans-serif !important;
+        font-size: 14px !important;
+        outline: none !important;
+      }
+
+      input[type="text"]:focus,
+      input[type="search"]:focus {
+        border-color: var(--accent) !important;
+      }
+
+      .bibbase_group {
+        background: var(--bg-alt) !important;
+        color: var(--ink) !important;
+        border: 1px solid var(--line) !important;
+        border-radius: 2px !important;
+        padding: 7px 14px !important;
+        margin: 22px 0 8px 0 !important;
+        font-family: "IBM Plex Mono", monospace !important;
+        font-size: 13px !important;
+        font-weight: 500 !important;
+        cursor: pointer !important;
+      }
+
+      .bibbase_group:first-child {
+        margin-top: 0 !important;
+      }
+
+      .bibbase_group i,
+      .bibbase_group span {
+        color: var(--ink) !important;
+      }
+
+      .bibbase_paper {
+        padding: 12px 4px !important;
+        margin: 0 !important;
+        border-bottom: 1px solid var(--line) !important;
+        color: var(--ink-sec) !important;
+      }
+
+      .bibbase_paper_title {
+        color: var(--ink) !important;
+        font-weight: 600 !important;
+        font-size: 15px !important;
+      }
+
+      .bibbase_paper_author {
+        color: var(--muted) !important;
+      }
+
+      .bibbase_stats_paper,
+      .bibbase_icon {
+        opacity: 0.75 !important;
+      }
+
+      .dropdown-menu {
+        background: var(--bg) !important;
+        border: 1px solid var(--line-strong) !important;
+        border-radius: 2px !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+      }
+
+      .dropdown-menu > li > a {
+        color: var(--ink) !important;
+      }
+
+      .dropdown-menu > li > a:hover {
+        background: var(--bg-alt) !important;
+        color: var(--accent) !important;
+      }
+
+      .well,
+      pre.bibbase_bibtex {
+        background: var(--bg-alt) !important;
+        color: var(--ink-sec) !important;
+        border: 1px solid var(--line) !important;
+        border-radius: 2px !important;
+        font-family: "IBM Plex Mono", monospace !important;
+        font-size: 12px !important;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="https://bibbase.org/service/mendeley/d5b9f595-4104-33d2-b640-e84dee1b7ded?jsonp=1&showSearch=true&titleLinks=true&bibbaseLink=false"></script>
+  </body>
+</html>

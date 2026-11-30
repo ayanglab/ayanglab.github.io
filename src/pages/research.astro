@@ -1,0 +1,164 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import projects from '../data/projects.json';
+import collaborators from '../data/collaborators.json';
+import teaching from '../data/teaching.json';
+import pubData from '../data/publications.json';
+---
+
+<Layout title="Research" description="Research programs, funded grants, clinical collaborators, and teaching at A Yang Lab.">
+  <section class="wrap py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="Research programs"
+      title="Imaging, analysis, and translational AI"
+      description="From physics-informed MRI acquisition to multi-centre federated clinical evaluation."
+    />
+
+    <!-- TWO DOMAINS -->
+    <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+      <a href="/imaging/" class="ed-card group p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">01 · Where it begins</p>
+        <h3 class="font-display mt-3 text-[28px] font-medium text-[var(--ink)] group-hover:text-[var(--accent)]">
+          Smart imaging and reconstruction
+        </h3>
+        <p class="mt-3 text-[16px] leading-relaxed text-[var(--muted)]">
+          Fast MRI acquisition, diffusion tensor imaging, data quality transfer, super-resolution, and generative physics-informed reconstruction.
+        </p>
+        <span class="ed-link mt-6 inline-block text-[14px]">Open online MRI tutorial →</span>
+      </a>
+      <a href="/challenges/" class="ed-card group p-8">
+        <p class="font-mono text-[13px] text-[var(--accent)]">02 · Where it ends</p>
+        <h3 class="font-display mt-3 text-[28px] font-medium text-[var(--ink)] group-hover:text-[var(--accent)]">
+          Analysis, prognosis, and benchmarks
+        </h3>
+        <p class="mt-3 text-[16px] leading-relaxed text-[var(--muted)]">
+          Airway segmentation, myocardial scar quantification, lung fibrosis prognosis, and open international medical imaging challenges (AIIB).
+        </p>
+        <span class="ed-link mt-6 inline-block text-[14px]">Explore AIIB challenges →</span>
+      </a>
+    </div>
+
+    <!-- VISUAL SHOWCASES -->
+    <div class="mt-24">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Visual showcases</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        {pubData.showcases.map((s) => (
+          <a href={s.image} target="_blank" rel="noreferrer" class="group block">
+            <div class="img-frame aspect-[16/10] bg-black">
+              <img src={s.image} alt={s.title} loading="lazy" class="h-full w-full object-cover" />
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- FUNDED PROJECTS (Clean structured grant cards) -->
+    <div class="mt-24">
+      <SectionHeader
+        eyebrow="Funded grants"
+        title="Major research projects and consortia"
+      />
+      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((p) => (
+          <article class="ed-card flex flex-col justify-between p-6">
+            <div>
+              <div class="flex items-start justify-between gap-4">
+                <div class="inline-flex h-11 items-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-2.5 py-1.5">
+                  <img src={p.image} alt={p.funder} loading="lazy" class="max-h-8 max-w-[140px] object-contain" />
+                </div>
+                <span class="font-mono text-[12px] text-[var(--muted)] shrink-0">{p.period}</span>
+              </div>
+
+              <p class="mt-5 font-mono text-[12px] text-[var(--accent)]">
+                {p.funder}
+              </p>
+              <h3 class="mt-1.5 text-[16px] font-semibold leading-snug text-[var(--ink)]">
+                {p.title}
+              </h3>
+
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                {p.tags.map((tag) => (
+                  <span class="border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-2 py-0.5 font-mono text-[11px] text-[var(--muted)]">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div class="mt-6 space-y-1 border-t border-[var(--line)] pt-4">
+              <p class="font-mono text-[13px] font-medium text-[var(--ink)]">{p.award}</p>
+              <div class="flex items-center justify-between gap-2 text-[13px] text-[var(--muted)]">
+                <span>{p.role}</span>
+                {p.href && (
+                  <a href={p.href} target="_blank" rel="noreferrer" class="ed-link text-[13px]">
+                    Website ↗
+                  </a>
+                )}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <!-- TEACHING -->
+    <div class="mt-24">
+      <SectionHeader
+        eyebrow="Teaching"
+        title="Courses at Imperial College London"
+      />
+      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {teaching.map((t) => {
+          const metaLines = t.lines
+            .slice(1)
+            .filter((l) => !l.startsWith('http') && !l.toLowerCase().includes('tbd'));
+          return (
+            <article class="ed-card flex flex-col justify-between p-7">
+              <div>
+                <h3 class="text-[17px] font-semibold leading-snug text-[var(--ink)]">{t.title}</h3>
+                <p class="mt-3 text-[15px] leading-relaxed text-[var(--muted)]">
+                  {t.lines[0]}
+                </p>
+                {metaLines.length > 0 && (
+                  <div class="mt-4 space-y-1 border-t border-[var(--line)] pt-3 font-mono text-[12px] text-[var(--muted)]">
+                    {metaLines.map((line) => (
+                      <p>{line}</p>
+                    ))}
+                  </div>
+                )}
+              </div>
+              {t.links.length > 0 && (
+                <div class="mt-5 border-t border-[var(--line)] pt-4">
+                  <a href={t.links[0].href} target="_blank" rel="noreferrer" class="ed-link text-[14px]">
+                    Course details ↗
+                  </a>
+                </div>
+              )}
+            </article>
+          );
+        })}
+      </div>
+    </div>
+
+    <!-- COLLABORATORS -->
+    <div class="mt-24">
+      <SectionHeader
+        eyebrow="Collaborators"
+        title="Academic, clinical, and industrial partners"
+      />
+      <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+        {collaborators.map((c) => (
+          <a
+            href={c.href || '#'}
+            target="_blank"
+            rel="noreferrer"
+            class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-5 py-4 transition-colors hover:border-[var(--line-strong)]"
+          >
+            <img src={c.image} alt={c.name} loading="lazy" class="max-h-12 max-w-full object-contain" />
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

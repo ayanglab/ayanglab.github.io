@@ -1,0 +1,108 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'A Yang Lab (AYL) at Imperial College London — AI-driven techniques for medical imaging, biomedicine, and translational digital healthcare.',
+} = Astro.props;
+
+const fullTitle =
+  title === 'Home'
+    ? 'A Yang Lab (AYL) — Imperial College London'
+    : `${title} — A Yang Lab (AYL)`;
+---
+
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <title>{fullTitle}</title>
+
+    <!-- Zero-flash theme initialization before paint (Light default) -->
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ayl-theme');
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <ClientRouter />
+
+    <!-- Google Analytics -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-RE8KT6T64R"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-RE8KT6T64R');
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-[var(--btn-primary-bg)] focus:text-[var(--btn-primary-ink)] focus:px-4 focus:py-2 focus:text-sm"
+    >
+      Skip to content
+    </a>
+
+    <Navbar />
+    <main id="main-content" class="flex-1 pt-[72px]">
+      <slot />
+    </main>
+    <Footer />
+
+    <script>
+      function syncTheme() {
+        try {
+          const saved = localStorage.getItem('ayl-theme');
+          const theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      }
+
+      function initReveal() {
+        const els = document.querySelectorAll('.reveal');
+        if (!els.length) return;
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.06 }
+        );
+        els.forEach((el) => observer.observe(el));
+      }
+
+      initReveal();
+      document.addEventListener('astro:after-swap', () => {
+        syncTheme();
+        initReveal();
+      });
+    </script>
+  </body>
+</html>

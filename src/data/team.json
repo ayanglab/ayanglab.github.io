@@ -1,0 +1,1217 @@
+{
+  "pi": {
+    "name": "Guang Yang 🇨🇳 ⚦",
+    "image": "/img/GY_New.svg",
+    "details": [
+      "⏣ Ph.D, MS.c,",
+      "IEEE Senior Member,",
+      "SPIE Life Member,",
+      "BMVC & MICCAI Member",
+      "⎈ Head of the AYL",
+      "⎈ Associate Professor (Senior Lecturer),",
+      "Bioengineering Department",
+      "&",
+      "Imperial-X",
+      ", Imperial College London",
+      "⎈",
+      "UKRI Future Leaders Fellow",
+      "⎈ Editorial Board Member and Associate Editor of:",
+      "npj Digital Medicine",
+      ";",
+      "Medical Image Analysis;",
+      "IEEE Transactions on Medical Imaging",
+      ";",
+      "IEEE Transactions on Big Data",
+      ";",
+      "IEEE Transactions on Emerging Topics in Computational Intelligence;",
+      "International Journal of Imaging Systems and Technology;",
+      "Computerized Medical Imaging and Graphics;",
+      "IEEE Transactions on Cybernetics;",
+      "Neurocomputing.",
+      "⌘",
+      "Fast MRI",
+      "Deep Learning",
+      "Machine Learning",
+      "Federated Learning",
+      "Pattern Recognition",
+      "Medical Image Analysis",
+      "Explainable and Trustworthy AI"
+    ],
+    "links": [
+      {
+        "label": "Guang Yang",
+        "href": "https://www.imperial.ac.uk/people/g.yang"
+      },
+      {
+        "label": "Bioengineering Department",
+        "href": "https://www.imperial.ac.uk/bioengineering/"
+      },
+      {
+        "label": "Imperial-X",
+        "href": "https://ix.imperial.ac.uk/"
+      },
+      {
+        "label": "UKRI Future Leaders Fellow",
+        "href": "https://profiles.flfdevnet.com/profile/g-yangimperial-ac-uk/"
+      },
+      {
+        "label": "npj Digital Medicine",
+        "href": "https://www.nature.com/npjdigitalmed/"
+      },
+      {
+        "label": "Medical Image Analysis;",
+        "href": "https://www.sciencedirect.com/journal/medical-image-analysis"
+      },
+      {
+        "label": "IEEE Transactions on Medical Imaging",
+        "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=42"
+      },
+      {
+        "label": "IEEE Transactions on Big Data",
+        "href": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6687317"
+      }
+    ]
+  },
+  "pdras": [
+    {
+      "name": "Yingying Fang 🇨🇳 ♀︎",
+      "image": "/img/YY2.svg",
+      "role": "Postdoc Research Associate, · Bioengineering Department, Imperial College London",
+      "period": "2021-now",
+      "topics": [
+        "Inverse Problems",
+        "Multifactorial Analysis",
+        "Diagnostic and Prognostic Models"
+      ],
+      "links": [
+        {
+          "label": "Yingying Fang",
+          "href": "https://profiles.imperial.ac.uk/y.fang"
+        }
+      ]
+    },
+    {
+      "name": "Sheng Zhang 🇨🇳 ⚦",
+      "image": "/img/SZ.svg",
+      "role": "MSCA UKRI Research Fellow, · Bioengineering Department, Imperial College London",
+      "period": "2022-now",
+      "topics": [
+        "Segmentation",
+        "Explainable AI",
+        "Diagnostic and Prognostic Models"
+      ],
+      "links": [
+        {
+          "label": "Sheng Zhang",
+          "href": "https://profiles.imperial.ac.uk/sheng.zhang"
+        }
+      ]
+    },
+    {
+      "name": "Yang Nan 🇨🇳 ⚦",
+      "image": "/img/YN.svg",
+      "role": "Postdoc Research Associate, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Foundation Models",
+        "Data Harmonisation",
+        "Unsupervised Segmentation"
+      ],
+      "links": [
+        {
+          "label": "Yang Nan",
+          "href": "https://scholar.google.com.hk/citations?user=bfIiCesAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Xiaodan Xing 🇨🇳 ♀︎",
+      "image": "/img/XD.svg",
+      "role": "Postdoc Research Associate (Part-time), · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Data Synthesis",
+        "Privacy-preserved Learning"
+      ],
+      "links": [
+        {
+          "label": "Xiaodan Xing",
+          "href": "https://scholar.google.com/citations?user=dUFYArYAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Liutao Yang 🇨🇳 ⚦",
+      "image": "/img/LTY.webp",
+      "role": "Postdoc Research Associate, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Low Dose CT/PET Reconstruction"
+      ],
+      "links": [
+        {
+          "label": "Liutao Yang",
+          "href": "https://scholar.google.com.hk/citations?user=ERhFinoAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Zi Wang 🇨🇳 ⚦",
+      "image": "/img/ZW.webp",
+      "role": "Postdoc Research Associate, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Quantitative MRI"
+      ],
+      "links": [
+        {
+          "label": "Zi Wang",
+          "href": "https://scholar.google.co.uk/citations?user=HtSjVDUAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Chunling Tang 🇨🇳 ⚦",
+      "image": "/img/CLT.svg",
+      "role": "Research Fellow, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Cell Imaging",
+        "Organoid"
+      ],
+      "links": []
+    }
+  ],
+  "phd_primary": [
+    {
+      "name": "Ming Li 🇨🇳 ⚦",
+      "image": "/img/ML.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Research Assistant, · Bioengineering Department, Imperial College London",
+      "period": "2021-now",
+      "topics": [
+        "Federated Learning",
+        "Explainable and Trustyworthy AI"
+      ],
+      "links": [
+        {
+          "label": "Ming Li",
+          "href": "https://scholar.google.com/citations?user=0gNvQVcAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Yinzhe Wu 🇨🇳 ⚦",
+      "image": "/img/YZ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Imperial President’s Scholarship Winner",
+      "period": "2022-now",
+      "topics": [
+        "DT-CMR",
+        "Tractography",
+        "Super-resolution"
+      ],
+      "links": [
+        {
+          "label": "Yinzhe Wu",
+          "href": "https://scholar.google.com/citations?user=1EsA7vcAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Fanwen Wang 🇨🇳 ♀︎",
+      "image": "/img/FWW.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Research Assistant, · Bioengineering Department, Imperial College London",
+      "period": "2022-now",
+      "topics": [
+        "Radiomics",
+        "Registration"
+      ],
+      "links": [
+        {
+          "label": "Fanwen Wang",
+          "href": "https://scholar.google.com/citations?user=-lT1KRoAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Shiyi Wang 🇨🇳 ♀︎",
+      "image": "/img/SYW.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2022-now",
+      "topics": [
+        "Active Learning",
+        "Explainable and Trustyworthy AI",
+        "Airway and Vessel Segmentation"
+      ],
+      "links": [
+        {
+          "label": "Shiyi Wang",
+          "href": "https://scholar.google.com/citations?user=PvKDmfoAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Zhangming Niu 🇸🇪 ⚦",
+      "image": "/img/ZMN.svg",
+      "role": "PhD Student, · National Heart and Lung Institute, Imperial College London",
+      "period": "2022-now (Part-time)",
+      "topics": [
+        "Prognositic Models",
+        "AI in Drug Discovery"
+      ],
+      "links": [
+        {
+          "label": "Zhangming Niu",
+          "href": "https://scholar.google.com/citations?user=p_Jc_A8AAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Chenyu Zhang 🇨🇳 ♀︎",
+      "image": "/img/CYZ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "EEG",
+        "Generative AI"
+      ],
+      "links": [
+        {
+          "label": "Chenyu Zhang",
+          "href": "https://scholar.google.com/citations?user=4_yLktEAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Zhenxuan Zhang 🇨🇳 ⚦",
+      "image": "/img/ZXZ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Fast MRI"
+      ],
+      "links": [
+        {
+          "label": "Zhenxuan Zhang",
+          "href": "https://scholar.google.com/citations?user=8DvgcegAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Le Jiang 🇨🇳 ⚦",
+      "image": "/img/LJ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Federated Learning"
+      ],
+      "links": [
+        {
+          "label": "Le Jiang",
+          "href": "https://scholar.google.com/citations?user=xNRB4RoAAAAJ&hl=zh"
+        }
+      ]
+    },
+    {
+      "name": "Jacob Nicholas Ross Walker 🇨🇭 ⚦",
+      "image": "/img/JW.webp",
+      "role": "PhD Student, · AI4Health CDT, Computing Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Lung Fibrosis Diagnosis and Prognosis"
+      ],
+      "links": [
+        {
+          "label": "Jacob Nicholas Ross Walker",
+          "href": "https://www.linkedin.com/in/jnrwalker/?originalSubdomain=uk"
+        }
+      ]
+    },
+    {
+      "name": "Zerui Li 🇨🇳 ⚦",
+      "image": "/img/ZRL.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Bioinformatics",
+        "AI in Drug Discovery"
+      ],
+      "links": [
+        {
+          "label": "Zerui Li",
+          "href": "https://scholar.google.com/citations?hl=en&user=fj6El1gAAAAJ"
+        }
+      ]
+    },
+    {
+      "name": "Xianglu Xiao 🇨🇳 ⚦",
+      "image": "/img/XLX.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "AI in Drug Discovery",
+        "AI in Science"
+      ],
+      "links": [
+        {
+          "label": "Xianglu Xiao",
+          "href": "https://scholar.google.com/citations?user=R48SPAgAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Shenglong Deng 🇨🇳 ♀︎",
+      "image": "/img/SLD.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Research Assistant, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Dynamic Resilience",
+        "AI in Drug Discovery"
+      ],
+      "links": [
+        {
+          "label": "Shenglong Deng",
+          "href": "https://scholar.google.com/citations?hl=en&user=WGDLayUAAAAJ&view_op=list_works&sortby=pubdate"
+        }
+      ]
+    },
+    {
+      "name": "Sicheng Wang 🇨🇳 ⚦",
+      "image": "/img/SCW.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "AIVC",
+        "Agentic AI",
+        "Generative AI",
+        "Foundation Models"
+      ],
+      "links": [
+        {
+          "label": "Sicheng Wang",
+          "href": "https://scholar.google.com/citations?user=DEXd0xIAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Peiyuan Jing 🇨🇳 ⚦",
+      "image": "/img/PYJ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Report Generation",
+        "PET Imaging and Analysis"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yitong Luo 🇨🇳 ⚦",
+      "image": "/img/HSZ.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "AI in Food Engineering"
+      ],
+      "links": [
+        {
+          "label": "Yitong Luo",
+          "href": "https://scholar.google.com/citations?user=kRkZSVIAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Liwei Hu 🇨🇳 ⚦",
+      "image": "/img/LWH.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Multimodal Cardiac Data and Imaging"
+      ],
+      "links": [
+        {
+          "label": "Liwei Hu",
+          "href": "https://scholar.google.com/citations?hl=en&user=uqgc2N0AAAAJ"
+        }
+      ]
+    },
+    {
+      "name": "Irina Yishuo Zhang 🇨🇳 ♀︎",
+      "image": "/img/IYSZ2.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Multiomics",
+        "Cell Imaging",
+        "AI in Drug Discovery"
+      ],
+      "links": [
+        {
+          "label": "Irina Yishuo Zhang",
+          "href": "https://scholar.google.com/citations?user=vOONNRIAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Ania Balcer 🇵🇱 ♀︎",
+      "image": "/img/ABP.svg",
+      "role": "PhD Student, · AI4Health CDT, Computing Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "AI in Vaccine Design"
+      ],
+      "links": []
+    }
+  ],
+  "phd_cosupervised": [
+    {
+      "name": "Ke Wen 🇨🇳 ♀︎",
+      "image": "/img/KW.svg",
+      "role": "PhD Student, · KCL-Imperial College Smart Medical Imaging CDT, · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-now",
+      "topics": [
+        "MRI Reconstruction",
+        "Sequence Programming"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yaqing Luo 🇨🇳 ♀︎",
+      "image": "/img/YQ.svg",
+      "role": "PhD Student, · KCL-Imperial College Smart Medical Imaging CDT, · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-now",
+      "topics": [
+        "MRI Reconstruction",
+        "Spiral Diffusion Tensor Cardiac MRI"
+      ],
+      "links": []
+    },
+    {
+      "name": "Kamrul Hasan 🇧🇩 ⚦",
+      "image": "/img/MKH.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2022-now",
+      "topics": [
+        "PINN",
+        "Segmentation",
+        "Fetal Heart Data Analysis"
+      ],
+      "links": [
+        {
+          "label": "Kamrul Hasan",
+          "href": "https://scholar.google.com/citations?user=36WXELIAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Roberto Sesia 🇬🇧 ⚦",
+      "image": "/img/RS.svg",
+      "role": "PhD Student, · National Heart and Lung Institute, Imperial College London",
+      "period": "2022-now",
+      "topics": [
+        "Diagnostic Models",
+        "Inforamtion Fusion"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yihao Luo 🇨🇳 ⚦",
+      "image": "/img/YHL.webp",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London",
+      "period": "2023-now",
+      "topics": [
+        "Graphics",
+        "Biomechanical Modelling"
+      ],
+      "links": [
+        {
+          "label": "Yihao Luo",
+          "href": "https://scholar.google.com/citations?user=fGfkWlUAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Matouš Elphick 🇬🇧 ⚦",
+      "image": "/img/ME.svg",
+      "role": "PhD Student, · Francis Crick Institute & Imperial College London · The Institute of Cancer Research",
+      "period": "2024-now",
+      "topics": [
+        "Bioimage Analysis",
+        "Computational Pathology"
+      ],
+      "links": [
+        {
+          "label": "Matouš Elphick",
+          "href": "https://scholar.google.com/citations?user=ZpqfoIQAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Lucas Seiji Kikuchi Iijima 🇧🇷 ⚦",
+      "image": "/img/LSKI2.svg",
+      "role": "PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2024-now",
+      "topics": [
+        "Deep Learning in Biomechanics"
+      ],
+      "links": []
+    },
+    {
+      "name": "Xiao Ma 🇨🇳 ⚦",
+      "image": "/img/XM.svg",
+      "role": "Visiting PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Generative AI",
+        "Medical Image Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Tao Wang 🇨🇳 ⚦",
+      "image": "/img/TW.svg",
+      "role": "Visiting PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Medical Image Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Ruicheng Yuan 🇨🇳 ⚦",
+      "image": "/img/RCY.svg",
+      "role": "Visiting PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Digital Pathology"
+      ],
+      "links": []
+    },
+    {
+      "name": "Fadong Shi 🇨🇳 ⚦",
+      "image": "/img/FDS.svg",
+      "role": "PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    }
+  ],
+  "masters": [
+    {
+      "name": "Weiye Bao 🇨🇳 ⚦",
+      "image": "/img/WYB.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Foundation Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Haijie Xu 🇨🇳 ⚦",
+      "image": "/img/HJX.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yijia Wang 🇨🇳 ♀︎",
+      "image": "/img/YJW.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Multimodal Data"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jingru Guo 🇨🇳 ♀︎",
+      "image": "/img/JRG.svg",
+      "role": "MSc Student, · Computing Department, Imperial College London",
+      "period": "2025-now",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Huichi Zhou 🇨🇳 ⚦",
+      "image": "/img/HCZ.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Foundation Models"
+      ],
+      "links": [
+        {
+          "label": "Huichi Zhou",
+          "href": "https://scholar.google.com/citations?user=1IJyxpUAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Peiyuan Jing 🇨🇳 ⚦",
+      "image": "/img/PYJ.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "LF-HF MRI",
+        "Report Generation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Haosen Zhang 🇨🇳 ⚦",
+      "image": "/img/YTL.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Fast MRI",
+        "Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "KinHei Lee 🇨🇳 ⚦",
+      "image": "/img/KHL.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Report Generation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Junxian Du 🇨🇳 ⚦",
+      "image": "/img/JXD.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    },
+    {
+      "name": "Hamidreza Sadeghsalehi 🇮🇷 ⚦",
+      "image": "/img/HS.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Medical Image Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Ula Briski 🇸🇮♀︎",
+      "image": "/img/UB.svg",
+      "role": "MRes Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Generative AI"
+      ],
+      "links": []
+    },
+    {
+      "name": "Congren Dai 🇨🇳 ⚦",
+      "image": "/img/CRD.svg",
+      "role": "MRes Student, · Computing Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Online Continual Learning"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yitong Luo 🇨🇳 ⚦",
+      "image": "/img/HSZ.svg",
+      "role": "MSc Student, · Computing Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    },
+    {
+      "name": "Hongjie Wu 🇨🇳 ♀︎",
+      "image": "/img/HJW.svg",
+      "role": "MSc Student, · Computing Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    },
+    {
+      "name": "Chris Shi 🇨🇳 ⚦",
+      "image": "/img/CS.svg",
+      "role": "MSc Student, · Bioengineering Department, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Active Learning"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yue Yang 🇨🇳 ♀︎",
+      "image": "/img/YY4.svg",
+      "role": "MSc Student, · Department of Surgery and Cancer, Imperial College London",
+      "period": "2024-2025",
+      "topics": [
+        "Cell Imaging"
+      ],
+      "links": []
+    },
+    {
+      "name": "Michael Tanzer 🇮🇹 ⚦",
+      "image": "/img/MT.svg",
+      "role": "PhD Student, · AI4Health CDT, · Computing Department, Imperial College London · Supervised with Daniel Rueckert and Sonia Nielles-Vallespin",
+      "period": "2020-2025",
+      "topics": [
+        "Fast MRI",
+        "MRI Reconstruction",
+        "Diffusion Tensor Cardiac MRI",
+        "Now PDRA at NHLI"
+      ],
+      "links": [
+        {
+          "label": "Michael Tanzer",
+          "href": "https://scholar.google.com/citations?user=mQ_CDMEAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Jiahao Huang 🇨🇳 ⚦",
+      "image": "/img/JH.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Research Assistant, · Bioengineering Department, Imperial College London",
+      "period": "2021-2025",
+      "topics": [
+        "Fast MRI",
+        "MRI Reconstruction",
+        "Generative Adversarial Networks"
+      ],
+      "links": [
+        {
+          "label": "Jiahao Huang",
+          "href": "https://scholar.google.com.hk/citations?user=ap-tq8cAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Xiaodan Xing 🇨🇳 ♀︎",
+      "image": "/img/XD.svg",
+      "role": "PhD Student, · Bioengineering Department, Imperial College London · Research Assistant, · Bioengineering Department, Imperial College London",
+      "period": "2021-2024",
+      "topics": [
+        "Data Synthesis",
+        "Privacy-preserved Learning",
+        "Now AI/ML Engineer at GSK"
+      ],
+      "links": [
+        {
+          "label": "Xiaodan Xing",
+          "href": "https://scholar.google.com/citations?user=dUFYArYAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Caiwen Jiang 🇨🇳 ⚦",
+      "image": "/img/CWJ.webp",
+      "role": "Visiting PhD Student, · Department of Bioengineering, Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "XAI",
+        "Segmentation",
+        "Federated Learning"
+      ],
+      "links": [
+        {
+          "label": "Caiwen Jiang",
+          "href": "https://scholar.google.com/citations?user=UiwbZlcAAAAJ&hl=zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "Federico Felder 🇦🇷 ⚦",
+      "image": "/img/FF.svg",
+      "role": "Clinical Fellow, · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-2024",
+      "topics": [
+        "Lung Fibrosis",
+        "COVID-19",
+        "Radiology"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jun-Jie Hu 🇨🇳 ⚦",
+      "image": "/img/JJH.svg",
+      "role": "Postdoc Research Associate, · National Heart and Lung Institute, Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Federated Learning",
+        "Quantum Computing",
+        "Multifactorial Analysis",
+        "Now research scientist at Shanghai Academy of AI for Science"
+      ],
+      "links": [
+        {
+          "label": "Jun-Jie Hu",
+          "href": "https://scholar.google.com/citations?user=R-H-UoYAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Zihao Jin 🇨🇳 ⚦",
+      "image": "/img/JZH.webp",
+      "role": "MRes Student, · Department of Metabolism, Digestion and Reproduction, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Prognostic Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yijian Gao 🇨🇳 ⚦",
+      "image": "/img/YJG.webp",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Clinical Report Synthesis"
+      ],
+      "links": []
+    },
+    {
+      "name": "Junzhi Ning 🇨🇳 ⚦",
+      "image": "/img/JZN.webp",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Super-resolution"
+      ],
+      "links": []
+    },
+    {
+      "name": "Gavin (Zhiling) Yue 🇨🇳 ⚦",
+      "image": "/img/GZZY.svg",
+      "role": "MRes Student, · Department of Surgery and Cancer, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Explainable AI Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jey Tse Loh 🇲🇾 ♀︎",
+      "image": "/img/JTL.webp",
+      "role": "MEng Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Synthetic Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Ryan K L Ang 🇸🇬 ⚦",
+      "image": "/img/RKA.webp",
+      "role": "MEng Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Quantum Computing"
+      ],
+      "links": []
+    },
+    {
+      "name": "Kamrul Eshak 🇬🇧 ⚦",
+      "image": "/img/KE.webp",
+      "role": "MEng Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Siofra Murdoch 🇮🇪 ♀︎",
+      "image": "/img/SM.webp",
+      "role": "MSc Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Synthetic Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Qian Tong Lim 🇲🇾 ♀︎",
+      "image": "/img/QTL.webp",
+      "role": "MSc Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Super-resolution"
+      ],
+      "links": []
+    },
+    {
+      "name": "Zifan Zeng 🇨🇳 ♀︎",
+      "image": "/img/ZFZ.webp",
+      "role": "MSc Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Super-resolution"
+      ],
+      "links": []
+    },
+    {
+      "name": "Haotian Qi 🇨🇳 ⚦",
+      "image": "/img/HTQ.webp",
+      "role": "UROP Student, · Department of Computing, · Imperial College London",
+      "period": "2023-2024",
+      "topics": [
+        "Myocardium Infarction Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Lichao Wang 🇨🇳 ⚦",
+      "image": "/img/LCW.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Myocardium Infarction Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Caiwen Xu 🇨🇳 ♀︎",
+      "image": "/img/CWX.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "COVID CT Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Danting Zhang 🇨🇳 ♀︎",
+      "image": "/img/DTZ.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Histology Data Analysis"
+      ],
+      "links": []
+    },
+    {
+      "name": "Michael Yeung 🇬🇧 ⚦",
+      "image": "/img/MY.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Instance Segmentation"
+      ],
+      "links": [
+        {
+          "label": "Michael Yeung",
+          "href": "https://www.researchgate.net/profile/Michael-Yeung-10"
+        }
+      ]
+    },
+    {
+      "name": "Zeyu Tang 🇨🇳 ⚦",
+      "image": "/img/ZY2.svg",
+      "role": "UROP/MEng Student, · Bioengineering Department & · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-2023",
+      "topics": [
+        "Vecocity Mapping MRI",
+        "Cardiac MRI Segmentation",
+        "Now a PhD student at Cornell University"
+      ],
+      "links": [
+        {
+          "label": "Zeyu Tang",
+          "href": "https://scholar.google.com/citations?user=Hp5DOVIAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "April Wu 🇨🇳 ♀︎",
+      "image": "/img/YY.svg",
+      "role": "UROP/MEng Student, · Bioengineering Department & · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-2023",
+      "topics": [
+        "Vecocity Mapping MRI",
+        "Cardiac MRI Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Hao Li 🇬🇧 ⚦",
+      "image": "/img/HL.svg",
+      "role": "UROP Student, · Bioengineering Department & · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-2023",
+      "topics": [
+        "Vecocity Mapping MRI",
+        "Cardiac MRI Segmentation",
+        "Now a PhD student at Oxford University"
+      ],
+      "links": [
+        {
+          "label": "Hao Li",
+          "href": "https://www.ndcn.ox.ac.uk/team/hao-li"
+        }
+      ]
+    },
+    {
+      "name": "Weixun Luo 🇬🇧 ⚦",
+      "image": "/img/Avatar_ML.svg",
+      "role": "UROP Student, · Bioengineering Department & · National Heart and Lung Institute, Imperial College London",
+      "period": "2021-2023",
+      "topics": [
+        "Vecocity Mapping MRI",
+        "Cardiac MRI Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Mehak Gurnani 🇬🇧 ♀︎",
+      "image": "/img/MG.svg",
+      "role": "UROP · Medical Biosciences, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Airway Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Xiandong Zou 🇨🇳 ⚦",
+      "image": "/img/ZY.svg",
+      "role": "UROP Student, · Mathematics Department, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Fuzzy Learning"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jacob Nicholas Ross Walker 🇨🇭 ⚦",
+      "image": "/img/JW.webp",
+      "role": "MSc Student, · Department of Bioengineering, · Imperial College London",
+      "period": "2022-2023",
+      "topics": [
+        "Synthetic Models"
+      ],
+      "links": []
+    },
+    {
+      "name": "Yinzhe Wu 🇨🇳 ⚦",
+      "image": "/img/YZ.svg",
+      "role": "MEng/UROP Student, · Bioengineering Department & · National Heart and Lung Institute, Imperial College London",
+      "period": "2019-2022",
+      "topics": [
+        "Vecocity Mapping MRI",
+        "Cardiac MRI Segmentation"
+      ],
+      "links": [
+        {
+          "label": "Yinzhe Wu",
+          "href": "https://scholar.google.com/citations?user=1EsA7vcAAAAJ&hl=en"
+        }
+      ]
+    },
+    {
+      "name": "Yutong Chen 🇨🇳 ⚦",
+      "image": "/img/YT.svg",
+      "role": "UROP Student, · Faculty of Biology, · Cambridge University",
+      "period": "2019-2022",
+      "topics": [
+        "Fast MRI",
+        "MRI Reconstruction"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jonathan Hewlett 🇬🇧 ⚦",
+      "image": "/img/JH_MRes.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2021-2022",
+      "topics": [
+        "GAN Based Fast DT-CMR"
+      ],
+      "links": []
+    },
+    {
+      "name": "Chibudom Onuorah 🇬🇧 ♀︎",
+      "image": "/img/CO.svg",
+      "role": "MRes Student, · Department of Computing, · Imperial College London",
+      "period": "2021-2022",
+      "topics": [
+        "Long/Short-term COVID Prognosis"
+      ],
+      "links": [
+        {
+          "label": "Chibudom Onuorah",
+          "href": "https://www.linkedin.com/in/chibonuorah/?originalSubdomain=uk"
+        }
+      ]
+    },
+    {
+      "name": "Yifan Yuan 🇨🇳 ⚦",
+      "image": "/img/YFY.svg",
+      "role": "MRes Student, · Department of Physics, · Imperial College London",
+      "period": "2021-2022",
+      "topics": [
+        "Whole Heart Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Baiyu Su 🇨🇳 ⚦",
+      "image": "/img/BYS.svg",
+      "role": "UROP Student, · Cambridge University",
+      "period": "2021-2022",
+      "topics": [
+        "Airway Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Selena Linden 🇬🇧 ♀︎",
+      "image": "/img/SL.svg",
+      "role": "UROP Student, · Mathematics Department, · Imperial College London",
+      "period": "2021-2022",
+      "topics": [
+        "Multi-organ Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Jonathan Rubin 🇬🇧 ⚦",
+      "image": "/img/JR.svg",
+      "role": "UROP Student, · Mathematics Department, · Imperial College London",
+      "period": "2021-2022",
+      "topics": [
+        "Multi-organ Segmentation"
+      ],
+      "links": []
+    },
+    {
+      "name": "Michael Yeung 🇬🇧 ⚦",
+      "image": "/img/MY.svg",
+      "role": "UROP Student, · Department of Radiology, · Cambridge University",
+      "period": "2021-2022",
+      "topics": [
+        "Biomedical Image Segmentation"
+      ],
+      "links": [
+        {
+          "label": "Michael Yeung",
+          "href": "https://www.linkedin.com/in/michael-yeung-277b091a9/?originalSubdomain=uk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+---
+
+<Layout title="MRI Reconstruction Tutorial" description="An Online Tutorial of Modern MRI Reconstruction by A Yang Lab.">
+  <section class="wrap max-w-[900px] py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="Smart imaging tutorial"
+      title="Modern MRI reconstruction"
+      description="An online primer on MRI physics, k-space sampling, signal, contrast, and AI-driven reconstruction."
+      actionHref="/research/"
+      actionLabel="← Back to research"
+    />
+
+    <!-- Banner -->
+    <div class="mt-10 img-frame bg-[var(--bg-alt)]">
+      <img
+        src="/img/Xnip2021-12-11_18-54-34.webp"
+        alt="Modern MRI Reconstruction Overview"
+        class="w-full object-cover"
+      />
+    </div>
+
+    <!-- Intro -->
+    <p class="mt-8 text-[16px] leading-[1.75] text-[var(--ink-secondary)]">
+      I found MRI research fascinating, not only because its developments won at least twice of Nobel Prize (Richard Robert Ernst, The Nobel Prize in Chemistry 1991, and Paul C. Lauterbur and Peter Mansfield, The Nobel Prize in Physiology or Medicine 2003), but more importantly, MRI spans almost every field of research — including mathematics, physics, chemistry, medicine, computing, and now artificial intelligence in digital healthcare.
+    </p>
+
+    <div class="mt-10 border border-[var(--line)] rounded-[2px] bg-[var(--surface)] p-8 sm:p-10">
+      <div class="flex flex-wrap items-baseline justify-between gap-4 border-b border-[var(--line)] pb-6">
+        <h2 id="an-online-tutorial-of-modern-mri-reconstruction" class="font-display text-[28px] font-medium text-[var(--ink)]">
+          An Online Tutorial of Modern MRI Reconstruction
+        </h2>
+        <p class="text-[14px] text-[var(--muted)]">
+          Feedback:{' '}
+          <a href="mailto:g.yang@imperial.ac.uk" class="ed-link">
+            g.yang@imperial.ac.uk
+          </a>
+        </p>
+      </div>
+
+      <!-- Table of Contents -->
+      <nav aria-label="Tutorial contents" class="mt-6 border-b border-[var(--line)] pb-6">
+        <p class="font-mono text-[12px] text-[var(--muted)]">Contents</p>
+        <ul class="mt-3 space-y-2 text-[15px]">
+          <li>
+            <a href="#mri-basics" class="ed-link">1. MRI Basics</a>
+            <ul class="mt-1.5 ml-5 flex flex-wrap gap-x-5 gap-y-1 text-[14px] text-[var(--muted)]">
+              <li><a href="#signal" class="hover:text-[var(--accent)]">1.1 Signal</a></li>
+              <li><a href="#contrast" class="hover:text-[var(--accent)]">1.2 Contrast</a></li>
+              <li><a href="#k-space" class="hover:text-[var(--accent)]">1.3 k-space</a></li>
+            </ul>
+          </li>
+          <li><a href="#mr-physics" class="ed-link">2. MR Physics</a></li>
+          <li><a href="#mathematics-of-mr" class="ed-link">3. Mathematics of MR</a></li>
+          <li>
+            <a href="#mri-reconstruction" class="ed-link">4. MRI Reconstruction</a>
+            <ul class="mt-1.5 ml-5 text-[14px] text-[var(--muted)]">
+              <li><a href="#multi-line-code" class="hover:text-[var(--accent)]">4.1 MATLAB Example &amp; Formulation</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sections -->
+      <div class="mt-8 space-y-10">
+        <section id="mri-basics" class="scroll-mt-24">
+          <h3 class="font-display text-[24px] font-medium text-[var(--ink)]">1. MRI Basics</h3>
+          <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div id="signal" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+              <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">Signal</h4>
+              <p class="mt-1.5 text-[14px] text-[var(--muted)]">Nuclear spin excitation and free induction decay.</p>
+            </div>
+            <div id="contrast" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+              <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">Contrast</h4>
+              <p class="mt-1.5 text-[14px] text-[var(--muted)]">T1, T2, and proton-density tissue relaxation mechanisms.</p>
+            </div>
+            <div id="k-space" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+              <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">k-space</h4>
+              <p class="mt-1.5 text-[14px] text-[var(--muted)]">Spatial frequency encoding and Fourier sampling trajectories.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="mr-physics" class="scroll-mt-24 border-t border-[var(--line)] pt-8">
+          <h3 class="font-display text-[24px] font-medium text-[var(--ink)]">2. MR Physics</h3>
+          <ul class="mt-4 list-disc space-y-2 pl-5 text-[15px] text-[var(--ink-secondary)]">
+            <li>Spin-echo pulse sequences.</li>
+            <li>Gradient-echo pulse sequences.</li>
+          </ul>
+        </section>
+
+        <section id="mathematics-of-mr" class="scroll-mt-24 border-t border-[var(--line)] pt-8">
+          <h3 class="font-display text-[24px] font-medium text-[var(--ink)]">3. Mathematics of MR</h3>
+          <p class="mt-3 text-[15px] text-[var(--muted)]">
+            Forward imaging operator, Fourier transform encoding, and inverse problem regularisation.
+          </p>
+        </section>
+
+        <section id="mri-reconstruction" class="scroll-mt-24 border-t border-[var(--line)] pt-8">
+          <h3 class="font-display text-[24px] font-medium text-[var(--ink)]">4. MRI Reconstruction</h3>
+
+          <h4 id="multi-line-code" class="scroll-mt-24 mt-6 font-mono text-[13px] font-medium text-[var(--accent)]">
+            MATLAB Example
+          </h4>
+          <pre class="mt-3 overflow-x-auto border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4 font-mono text-[14px] leading-relaxed text-[var(--ink)]"><code>{`load mri;
+montage(D,map)
+title('Horizontal Slices')`}</code></pre>
+
+          <p class="mt-3 font-mono text-[12px] text-[var(--muted)]">
+            Reference:{' '}
+            <a
+              href="https://www.mathworks.com/help/images/exploring-slices-from-a-3-dimensional-mri-data-set.html"
+              target="_blank"
+              rel="noreferrer"
+              class="ed-link"
+            >
+              MATLAB 3-D MRI Slice Exploration Documentation ↗
+            </a>
+          </p>
+
+          <div id="math-block" class="mt-8 space-y-4 border-t border-[var(--line)] pt-6 text-[16px] text-[var(--ink)]">
+            <p class="font-mono text-[13px] text-[var(--accent)]">Inverse Problem Formulation</p>
+            <div class="overflow-x-auto border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-6 py-5 text-center">
+              {`\\[\\underset{x}{\\mathrm{argmin}} \\, \\mathcal{L} = \\underset{x}{\\mathrm{argmin}} \\, \\frac{\\lambda}{2} \\| y - Ax \\|_2^2 + R(x)\\]`}
+            </div>
+            <p class="text-[16px] text-[var(--ink-secondary)]">
+              Gradient descent update:{' '}
+              <span>{`\\(x_{t+1} = x_t - \\alpha \\nabla_{x_t} \\mathcal{L}(x_t)\\)`}</span>
+            </p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- MathJax 3 with View-Transitions re-typeset support -->
+  <script is:inline>
+    window.MathJax = window.MathJax || {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        tags: 'ams',
+      },
+      svg: { fontCache: 'global' },
+    };
+
+    function typesetMath() {
+      if (window.MathJax && window.MathJax.typesetPromise) {
+        window.MathJax.typesetPromise();
+      } else if (!document.getElementById('mathjax-script')) {
+        var s = document.createElement('script');
+        s.id = 'mathjax-script';
+        s.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js';
+        s.async = true;
+        document.head.appendChild(s);
+      }
+    }
+
+    typesetMath();
+    document.addEventListener('astro:after-swap', typesetMath);
+  </script>
+</Layout>

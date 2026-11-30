@@ -1,0 +1,52 @@
+[
+  {
+    "name": "cmih white",
+    "image": "/img/cmih-white.webp",
+    "href": "https://www.cmih.maths.cam.ac.uk/"
+  },
+  {
+    "name": "Radiomics",
+    "image": "/img/Radiomics.svg",
+    "href": "https://radiomics.bio/"
+  },
+  {
+    "name": "MC2",
+    "image": "/img/MC2.webp",
+    "href": "https://www.medicalcloudcompany.com/"
+  },
+  {
+    "name": "QUIBIM",
+    "image": "/img/QUIBIM.webp",
+    "href": "https://quibim.com/"
+  },
+  {
+    "name": "Thirona",
+    "image": "/img/Thirona.webp",
+    "href": "https://thirona.eu/"
+  },
+  {
+    "name": "CDISC",
+    "image": "/img/CDISC.svg",
+    "href": "https://www.cdisc.org/"
+  },
+  {
+    "name": "GE",
+    "image": "/img/GE.svg",
+    "href": "https://www.gehealthcare.com/"
+  },
+  {
+    "name": "Siemens_Healthineers_logo",
+    "image": "/img/Siemens_Healthineers_logo.svg.webp",
+    "href": "https://www.siemens-healthineers.com/"
+  },
+  {
+    "name": "aladdin logo-white",
+    "image": "/img/astrazeneca.webp",
+    "href": "https://aladdinid.com/"
+  },
+  {
+    "name": "logo en-blue",
+    "image": "/img/logo-en-blue.svg",
+    "href": "https://www.mindrank.ai/"
+  }
+]

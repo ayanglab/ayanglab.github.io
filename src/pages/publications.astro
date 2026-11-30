@@ -1,0 +1,199 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import pubData from '../data/publications.json';
+---
+
+<Layout title="Publications" description="Selected papers, authored books, journal covers, and research posters of A Yang Lab.">
+  <section class="wrap py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="Publications"
+      title="Selected papers, books, and posters"
+      description="Over 420+ peer-reviewed publications and 19,000+ citations spanning Nature Biomedical Engineering, Nature Machine Intelligence, Radiology, IEEE TMI, and MICCAI."
+    />
+
+    <!-- SELECTED KEY PUBLICATIONS LEDGER -->
+    <div class="mt-16">
+      <div class="flex items-baseline justify-between">
+        <h3 class="font-mono text-[13px] text-[var(--accent)]">Selected key publications</h3>
+        <span class="font-mono text-[12px] text-[var(--muted)]">420+ total on Google Scholar</span>
+      </div>
+
+      <div class="mt-6 divide-y divide-[var(--line)] border-t border-b border-[var(--line)]">
+        {pubData.selectedPapers.map((paper) => (
+          <article class="group grid grid-cols-1 gap-2 py-6 transition-colors hover:bg-[var(--bg-alt)] md:grid-cols-12 md:items-baseline md:gap-6 md:px-4">
+            <div class="md:col-span-2">
+              <span class="font-mono text-[13px] text-[var(--muted)]">{paper.year}</span>
+            </div>
+            <div class="md:col-span-8">
+              <h4 class="text-[17px] font-semibold leading-snug text-[var(--ink)]">
+                {paper.title}
+              </h4>
+              <p class="mt-1.5 text-[14px] text-[var(--muted)]">{paper.authors}</p>
+              <p class="mt-1 font-mono text-[12px] text-[var(--accent)]">{paper.venue}</p>
+            </div>
+            <div class="md:col-span-2 md:text-right">
+              <a href={paper.href} target="_blank" rel="noreferrer" class="ed-link font-mono text-[13px]">
+                Paper ↗
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <!-- COMPLETE INDEX DIRECTORY -->
+      <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <a
+          href="https://scholar.google.com/citations?user=ZfzEFpsAAAAJ&hl=en"
+          target="_blank"
+          rel="noreferrer"
+          class="ed-card flex items-center justify-between p-5"
+        >
+          <div>
+            <p class="text-[15px] font-semibold text-[var(--ink)]">Google Scholar</p>
+            <p class="mt-0.5 font-mono text-[12px] text-[var(--muted)]">420+ papers · h-index 60</p>
+          </div>
+          <span class="font-mono text-[13px] text-[var(--accent)]">↗</span>
+        </a>
+        <a
+          href="https://profiles.imperial.ac.uk/g.yang/publications"
+          target="_blank"
+          rel="noreferrer"
+          class="ed-card flex items-center justify-between p-5"
+        >
+          <div>
+            <p class="text-[15px] font-semibold text-[var(--ink)]">Imperial College Repository</p>
+            <p class="mt-0.5 font-mono text-[12px] text-[var(--muted)]">Official open-access archive</p>
+          </div>
+          <span class="font-mono text-[13px] text-[var(--accent)]">↗</span>
+        </a>
+        <a
+          href="https://github.com/ayanglab"
+          target="_blank"
+          rel="noreferrer"
+          class="ed-card flex items-center justify-between p-5"
+        >
+          <div>
+            <p class="text-[15px] font-semibold text-[var(--ink)]">GitHub Code &amp; Models</p>
+            <p class="mt-0.5 font-mono text-[12px] text-[var(--muted)]">Open-source implementations</p>
+          </div>
+          <span class="font-mono text-[13px] text-[var(--accent)]">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- BOOKS (Clean 4-column row, wrapped in article so DOI browser extensions never break grid) -->
+    <div class="mt-24">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Authored and edited books</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {pubData.books.map((b) => (
+          <article class="ed-card ed-card-interactive group flex flex-col justify-between p-4">
+            <div class="img-frame flex h-64 w-full items-center justify-center border-0 bg-[var(--bg-alt)] p-3 sm:h-72">
+              <img src={b.image} alt={b.title} class="max-h-full max-w-full object-contain" />
+            </div>
+            <div class="mt-4 border-t border-[var(--line)] pt-3">
+              <h4 class="text-[15px] font-medium leading-snug text-[var(--ink)]">
+                {b.title}
+              </h4>
+              <div class="mt-1.5">
+                <a href={b.href || '#'} target="_blank" rel="noreferrer" class="ed-link font-mono text-[12px]">
+                  Publisher ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <!-- BOOK CHAPTERS -->
+    <div class="mt-24">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Book chapters</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+        {pubData.bookChapters.map((ch) => (
+          <article class="ed-card ed-card-interactive group flex flex-col justify-between p-5">
+            <div>
+              <div class="img-frame flex h-56 w-full items-center justify-center border-0 bg-[var(--bg-alt)] p-3">
+                <img src={ch.image} alt={ch.title} loading="lazy" class="max-h-full max-w-full object-contain" />
+              </div>
+              <p class="mt-4 font-mono text-[12px] text-[var(--muted)]">{ch.publisher}</p>
+              <h4 class="mt-1.5 text-[15px] font-semibold leading-snug text-[var(--ink)]">
+                {ch.title}
+              </h4>
+            </div>
+            <div class="mt-4 border-t border-[var(--line)] pt-3">
+              <a href={ch.href} target="_blank" rel="noreferrer" class="ed-link font-mono text-[12px]">
+                Read chapter ↗
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <!-- JOURNAL COVERS (Clean 2-column row, wrapped in article) -->
+    <div class="mt-24">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Journal covers</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {pubData.journalCovers.map((c) => (
+          <article class="ed-card ed-card-interactive group flex items-center gap-6 p-5">
+            <div class="h-32 w-24 shrink-0 overflow-hidden border border-[var(--line)] bg-[var(--bg-alt)]">
+              <img src={c.image} alt={c.title} loading="lazy" class="h-full w-full object-cover" />
+            </div>
+            <div>
+              <p class="font-mono text-[12px] text-[var(--muted)]">Cover Feature</p>
+              <h4 class="mt-1.5 text-[16px] font-semibold leading-snug text-[var(--ink)]">
+                {c.title}
+              </h4>
+              <div class="mt-3">
+                <a href={c.href || '#'} target="_blank" rel="noreferrer" class="ed-link text-[14px]">
+                  Read article ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <!-- POSTERS -->
+    <div class="mt-24">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Latest research posters</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {pubData.posters.map((p) => (
+          <a href={p.image} target="_blank" rel="noreferrer" class="ed-card group block p-3">
+            <div class="img-frame aspect-[16/10] border-0">
+              <img src={p.image} alt={p.title} loading="lazy" class="h-full w-full object-cover" />
+            </div>
+            <div class="mt-3 flex items-center justify-between px-1">
+              <span class="font-mono text-[13px] text-[var(--ink)] group-hover:text-[var(--accent)]">{p.title}</span>
+              <span class="font-mono text-[12px] text-[var(--muted)]">Full size ↗</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- COMPLETE BIBBASE / MENDELEY LIVE LIST (Isolated iframe — zero CSS conflict, bounded height) -->
+    <div class="mt-24">
+      <div class="flex flex-wrap items-baseline justify-between gap-4 border-b border-[var(--line)] pb-4">
+        <div>
+          <p class="font-mono text-[13px] text-[var(--accent)]">Complete bibliography</p>
+          <h3 class="font-display mt-1 text-[28px] font-medium text-[var(--ink)]">
+            Full publication list (Mendeley / BibBase)
+          </h3>
+        </div>
+        <span class="font-mono text-[12px] text-[var(--muted)]">Scrollable · Searchable live feed</span>
+      </div>
+      <div class="mt-6 overflow-hidden border border-[var(--line)] rounded-[2px] bg-[var(--surface)]">
+        <iframe
+          id="bibbase-iframe"
+          src="/bibbase-frame.html"
+          title="A Yang Lab Full Publication List"
+          loading="lazy"
+          class="h-[680px] w-full border-0"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+</Layout>
