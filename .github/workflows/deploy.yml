@@ -28,7 +28,38 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build with Astro
-        run: npm run build
+        env:
+          REPO_OWNER: ${{ github.repository_owner }}
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          if [ "$REPO_OWNER" != "ayanglab" ]; then
+            export SITE_URL="https://${REPO_OWNER}.github.io"
+            export BASE_PATH="/${REPO_NAME}"
+            npm run build
+            rm -f dist/CNAME
+            node -e '
+              const fs = require("fs");
+              const path = require("path");
+              const base = process.env.BASE_PATH;
+              function walk(dir) {
+                for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+                  const full = path.join(dir, entry.name);
+                  if (entry.isDirectory()) walk(full);
+                  else if (entry.name.endsWith(".html")) {
+                    let html = fs.readFileSync(full, "utf8");
+                    const prefix = base.replace(/\/$/, "");
+                    const esc = prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                    html = html.replace(new RegExp(`(href|src)="/(?!${esc.slice(1)}/|/)`, "g"), `$1="${prefix}/`);
+                    html = html.replace(new RegExp(`(url=)/(?!${esc.slice(1)}/|/)`, "g"), `$1${prefix}/`);
+                    fs.writeFileSync(full, html);
+                  }
+                }
+              }
+              walk("dist");
+            '
+          else
+            npm run build
+          fi
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
