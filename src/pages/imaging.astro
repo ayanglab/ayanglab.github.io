@@ -27,7 +27,7 @@ import SectionHeader from '../components/SectionHeader.astro';
       I found MRI research fascinating, not only because its developments won at least twice of Nobel Prize (Richard Robert Ernst, The Nobel Prize in Chemistry 1991, and Paul C. Lauterbur and Peter Mansfield, The Nobel Prize in Physiology or Medicine 2003), but more importantly, MRI spans almost every field of research — including mathematics, physics, chemistry, medicine, computing, and now artificial intelligence in digital healthcare.
     </p>
 
-    <div class="mt-10 border border-[var(--line)] rounded-[2px] bg-[var(--surface)] p-8 sm:p-10">
+    <div class="mt-10 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--surface)] p-8 sm:p-10">
       <div class="flex flex-wrap items-baseline justify-between gap-4 border-b border-[var(--line)] pb-6">
         <h2 id="an-online-tutorial-of-modern-mri-reconstruction" class="font-display text-[28px] font-medium text-[var(--ink)]">
           An Online Tutorial of Modern MRI Reconstruction
@@ -68,15 +68,15 @@ import SectionHeader from '../components/SectionHeader.astro';
         <section id="mri-basics" class="scroll-mt-24">
           <h3 class="font-display text-[24px] font-medium text-[var(--ink)]">1. MRI Basics</h3>
           <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            <div id="signal" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+            <div id="signal" class="scroll-mt-24 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-4">
               <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">Signal</h4>
               <p class="mt-1.5 text-[14px] text-[var(--muted)]">Nuclear spin excitation and free induction decay.</p>
             </div>
-            <div id="contrast" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+            <div id="contrast" class="scroll-mt-24 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-4">
               <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">Contrast</h4>
               <p class="mt-1.5 text-[14px] text-[var(--muted)]">T1, T2, and proton-density tissue relaxation mechanisms.</p>
             </div>
-            <div id="k-space" class="scroll-mt-24 border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4">
+            <div id="k-space" class="scroll-mt-24 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-4">
               <h4 class="font-mono text-[13px] font-medium text-[var(--accent)]">k-space</h4>
               <p class="mt-1.5 text-[14px] text-[var(--muted)]">Spatial frequency encoding and Fourier sampling trajectories.</p>
             </div>
@@ -104,7 +104,7 @@ import SectionHeader from '../components/SectionHeader.astro';
           <h4 id="multi-line-code" class="scroll-mt-24 mt-6 font-mono text-[13px] font-medium text-[var(--accent)]">
             MATLAB Example
           </h4>
-          <pre class="mt-3 overflow-x-auto border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-4 font-mono text-[14px] leading-relaxed text-[var(--ink)]"><code>{`load mri;
+          <pre class="mt-3 overflow-x-auto border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-4 font-mono text-[14px] leading-relaxed text-[var(--ink)]"><code>{`load mri;
 montage(D,map)
 title('Horizontal Slices')`}</code></pre>
 
@@ -122,7 +122,7 @@ title('Horizontal Slices')`}</code></pre>
 
           <div id="math-block" class="mt-8 space-y-4 border-t border-[var(--line)] pt-6 text-[16px] text-[var(--ink)]">
             <p class="font-mono text-[13px] text-[var(--accent)]">Inverse Problem Formulation</p>
-            <div class="overflow-x-auto border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-6 py-5 text-center">
+            <div class="overflow-x-auto border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] px-6 py-5 text-center">
               {`\\[\\underset{x}{\\mathrm{argmin}} \\, \\mathcal{L} = \\underset{x}{\\mathrm{argmin}} \\, \\frac{\\lambda}{2} \\| y - Ax \\|_2^2 + R(x)\\]`}
             </div>
             <p class="text-[16px] text-[var(--ink-secondary)]">

@@ -111,7 +111,7 @@ const organizers = [
       <h2 class="font-mono text-[13px] text-[var(--accent)]">Organisers and clinical partners</h2>
       <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {organizers.map((o) => (
-          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-5 py-4">
+          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-5 py-4">
             <img src={o.image} alt={o.name} loading="lazy" class="max-h-12 max-w-full object-contain" />
           </div>
         ))}

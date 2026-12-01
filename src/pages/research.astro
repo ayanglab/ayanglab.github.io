@@ -64,7 +64,7 @@ import pubData from '../data/publications.json';
           <article class="ed-card flex flex-col justify-between p-6">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="inline-flex h-11 items-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-2.5 py-1.5">
+                <div class="inline-flex h-11 items-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-2.5 py-1.5">
                   <img src={p.image} alt={p.funder} loading="lazy" class="max-h-8 max-w-[140px] object-contain" />
                 </div>
                 <span class="font-mono text-[12px] text-[var(--muted)] shrink-0">{p.period}</span>
@@ -79,7 +79,7 @@ import pubData from '../data/publications.json';
 
               <div class="mt-4 flex flex-wrap gap-1.5">
                 {p.tags.map((tag) => (
-                  <span class="border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-2 py-0.5 font-mono text-[11px] text-[var(--muted)]">
+                  <span class="border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] px-2 py-0.5 font-mono text-[11px] text-[var(--muted)]">
                     {tag}
                   </span>
                 ))}
@@ -91,7 +91,7 @@ import pubData from '../data/publications.json';
               <div class="flex items-center justify-between gap-2 text-[13px] text-[var(--muted)]">
                 <span>{p.role}</span>
                 {p.href && (
-                  <a href={p.href} target="_blank" rel="noreferrer" class="ed-link text-[13px]">
+                  <a href={p.href} target="_blank" rel="noreferrer" class="ed-link ml-auto shrink-0 text-[13px]">
                     Website ↗
                   </a>
                 )}
@@ -153,7 +153,7 @@ import pubData from '../data/publications.json';
             href={c.href || '#'}
             target="_blank"
             rel="noreferrer"
-            class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-5 py-4 transition-colors hover:border-[var(--line-strong)]"
+            class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-5 py-4 transition-colors hover:border-[var(--line-strong)]"
           >
             <img src={c.image} alt={c.name} loading="lazy" class="max-h-12 max-w-full object-contain" />
           </a>

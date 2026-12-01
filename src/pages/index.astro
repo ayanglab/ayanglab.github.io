@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import SectionHeader from '../components/SectionHeader.astro';
+import HeroScan from '../components/HeroScan.astro';
 import pubData from '../data/publications.json';
 import newsData from '../data/news.json';
 import funders from '../data/funders.json';
@@ -56,28 +57,21 @@ const latestNews = newsData.tweets.slice(0, 3);
       if (target) location.replace(target);
     })();
   </script>
-  <!-- HERO: Single calm editorial screen -->
-  <section class="border-b border-[var(--line)]">
-    <div class="wrap py-16 lg:py-24">
-      <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+  <!-- HERO -->
+  <section class="hero-glow relative overflow-hidden">
+    <HeroScan />
+    <div class="wrap relative pb-24 pt-14 lg:pb-32 lg:pt-24">
+      <div class="grid grid-cols-1 items-center lg:grid-cols-12">
         <div class="lg:col-span-7">
-          <p class="font-mono text-[13px] text-[var(--muted)]">
-            Imperial College London · White City Campus ·{' '}
-            <a
-              href="https://biomedicalimaging.org/2026/"
-              target="_blank"
-              rel="noreferrer"
-              class="ed-link"
-            >
-              IEEE ISBI 2026 General Chair ↗
-            </a>
-          </p>
+          <p class="eyebrow">Imperial College London · Bioengineering &amp; Imperial-X</p>
 
-          <h1 class="font-display mt-6 text-[40px] font-medium leading-[1.08] text-[var(--ink)] sm:text-[52px] lg:text-[58px]">
-            Trustworthy AI for biomedical imaging and clinical care.
+          <h1 class="font-display mt-6 text-[46px] font-medium leading-[1.02] text-[var(--ink)] sm:text-[64px] lg:text-[76px] lg:leading-[0.98]">
+            Trustworthy AI for
+            <span class="text-[var(--accent)]">biomedical imaging</span>
+            and clinical care.
           </h1>
 
-          <div class="mt-6 max-w-[60ch] space-y-4 text-[16px] leading-[1.72] text-[var(--ink-secondary)]">
+          <div class="mt-8 max-w-[62ch] space-y-4 text-[17px] leading-[1.7] text-[var(--ink-secondary)]">
             <p>
               The <strong class="font-semibold text-[var(--ink)]">A Yang Lab (AYL)</strong>, led by Dr.{' '}
               <a href="https://www.imperial.ac.uk/people/g.yang" target="_blank" rel="noreferrer" class="ed-link">
@@ -100,15 +94,6 @@ const latestNews = newsData.tweets.slice(0, 3);
           </div>
         </div>
 
-        <div class="lg:col-span-5">
-          <div class="img-frame aspect-[4/3] bg-black">
-            <img
-              src="/img/diffusion-mri-also-referred-to-as-diffusion-tensor-imaging-or-dti-of-the-human-brain-CUF29010.webp"
-              alt="Diffusion tensor imaging tractography of the human brain"
-              class="h-full w-full object-cover"
-            />
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -125,9 +110,10 @@ const latestNews = newsData.tweets.slice(0, 3);
       {pillars.map((p) => (
         <article class="ed-card ed-card-interactive group flex flex-col justify-between p-8">
           <div>
-            <div class="flex items-center justify-between font-mono text-[13px] text-[var(--muted)]">
+            <!-- ml-auto (not justify-between) keeps the link right even if a browser extension injects an icon -->
+            <div class="flex items-baseline gap-2 font-mono text-[13px] text-[var(--muted)]">
               <span>{p.num}</span>
-              <a href={p.href} target="_blank" rel="noreferrer" class="ed-link text-[13px]">
+              <a href={p.href} target="_blank" rel="noreferrer" class="ed-link ml-auto text-[13px]">
                 Key paper ↗
               </a>
             </div>
@@ -145,7 +131,7 @@ const latestNews = newsData.tweets.slice(0, 3);
   </section>
 
   <!-- FEATURED HIGHLIGHTS -->
-  <section id="highlights-anchor" class="scroll-mt-[72px] reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+  <section id="highlights-anchor" class="scroll-mt-24 reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
     <div class="wrap">
       <SectionHeader
         eyebrow="Selected work"
@@ -230,7 +216,7 @@ const latestNews = newsData.tweets.slice(0, 3);
   </section>
 
   <!-- FUNDERS (Real full-color logos on clean neutral plates) -->
-  <section id="funders-anchor" class="scroll-mt-[72px] reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+  <section id="funders-anchor" class="scroll-mt-24 reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
     <div class="wrap">
       <SectionHeader
         eyebrow="Support"
@@ -239,7 +225,7 @@ const latestNews = newsData.tweets.slice(0, 3);
 
       <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {funders.map((f) => (
-          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[2px] bg-[var(--logo-plate)] px-6 py-4">
+          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-6 py-4">
             <img
               src={f.image}
               alt={f.name}
@@ -254,14 +240,14 @@ const latestNews = newsData.tweets.slice(0, 3);
 
   <!-- CLOSING BAND: Recruitment -->
   <section class="reveal wrap pt-24">
-    <div class="border border-[var(--line-strong)] rounded-[2px] bg-[var(--surface)] p-10 sm:p-14">
+    <div class="feature-card p-10 sm:p-14">
       <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
         <div class="max-w-2xl">
-          <p class="font-mono text-[13px] text-[var(--accent)]">Open positions · Fall 2026 and fellowships</p>
-          <h2 class="font-display mt-3 text-[34px] font-medium leading-tight text-[var(--ink)] sm:text-[42px]">
-            Join our research community at Imperial College London.
+          <p class="eyebrow">Open positions · Fall 2026 and fellowships</p>
+          <h2 class="font-display mt-4 text-[34px] font-medium leading-[1.06] sm:text-[46px]">
+            Join our research community at <span class="text-[var(--feature-accent)]">Imperial College London.</span>
           </h2>
-          <p class="mt-4 text-[16px] leading-relaxed text-[var(--muted)]">
+          <p class="mt-5 text-[16px] leading-relaxed text-[var(--feature-muted)]">
             We welcome independent PhD applicants, postdoctoral fellows, MRes students, and academic or clinical collaborators. Please read our Lab Values before reaching out.
           </p>
         </div>

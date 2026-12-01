@@ -21,10 +21,10 @@ const groups = [
     />
 
     <!-- PI -->
-    <div class="mt-12 border border-[var(--line)] rounded-[2px] bg-[var(--surface)] p-8 sm:p-10">
+    <div class="mt-12 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--surface)] p-8 sm:p-10">
       <div class="grid grid-cols-1 items-start gap-8 md:grid-cols-12">
         <div class="md:col-span-3">
-          <div class="aspect-square max-w-[200px] overflow-hidden border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-2">
+          <div class="aspect-square max-w-[200px] overflow-hidden border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-2">
             <img src={team.pi.image} alt={team.pi.name} class="h-full w-full object-contain" />
           </div>
         </div>
@@ -39,7 +39,7 @@ const groups = [
           </p>
           <div class="mt-4 flex flex-wrap gap-1.5">
             {['Fast MRI', 'Deep Learning', 'Machine Learning', 'Federated Learning', 'Pattern Recognition', 'Medical Image Analysis', 'Explainable and Trustworthy AI'].map((kw) => (
-              <span class="border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-2.5 py-0.5 font-mono text-[12px] text-[var(--ink-secondary)]">
+              <span class="border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] px-2.5 py-0.5 font-mono text-[12px] text-[var(--ink-secondary)]">
                 {kw}
               </span>
             ))}
@@ -59,7 +59,7 @@ const groups = [
       {groups.map((g) => (
         <a
           href={`#${g.id}`}
-          class="inline-flex items-center gap-2 border border-[var(--line)] rounded-[2px] bg-[var(--surface)] px-3.5 py-2 text-[14px] text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+          class="inline-flex items-center gap-2 border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--surface)] px-3.5 py-2 text-[14px] text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
         >
           <span>{g.title}</span>
           <span class="font-mono text-[12px] text-[var(--muted)]">{g.count}</span>
@@ -80,7 +80,7 @@ const groups = [
             <article class="ed-card flex flex-col justify-between p-5">
               <div>
                 <div class="flex items-center gap-4">
-                  <div class="h-14 w-14 shrink-0 overflow-hidden border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] p-0.5">
+                  <div class="h-14 w-14 shrink-0 overflow-hidden border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-0.5">
                     {m.image ? (
                       <img src={m.image} alt={m.name} loading="lazy" class="h-full w-full object-contain" />
                     ) : (
@@ -115,7 +115,7 @@ const groups = [
               {m.topics && m.topics.length > 0 && (
                 <div class="mt-4 flex flex-wrap gap-1.5 border-t border-[var(--line)] pt-3">
                   {m.topics.slice(0, 4).map((topic) => (
-                    <span class="border border-[var(--line)] rounded-[2px] bg-[var(--bg-alt)] px-2 py-0.5 font-mono text-[12px] text-[var(--ink-secondary)]">
+                    <span class="border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] px-2 py-0.5 font-mono text-[12px] text-[var(--ink-secondary)]">
                       {topic}
                     </span>
                   ))}

@@ -1,0 +1,137 @@
+<!--
+  Decorative hero background: brain MRI, cardiac MRI, cell microscopy, pathology
+  and lung CT airways drift left -> right as halftone dots. Fades out under the
+  text (stays very faint behind it on desktop), faint overall on mobile.
+-->
+<div
+  aria-hidden="true"
+  class="pointer-events-none absolute inset-0 opacity-[0.12] lg:opacity-100 lg:[mask-image:linear-gradient(to_right,rgb(0_0_0/0.06)_0%,rgb(0_0_0/0.1)_50%,black_68%)]"
+>
+  <canvas data-hero-scan class="block h-full w-full"></canvas>
+</div>
+
+<script>
+  import { createCarousel } from './hero-carousel.js';
+
+  let stop: (() => void) | null = null;
+
+  function start(canvas: HTMLCanvasElement) {
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return () => {};
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let colors = readColors();
+    let car: ReturnType<typeof createCarousel>;
+    let w = 0;
+    let h = 0;
+    let raf = 0;
+    let last = 0;
+    let t = 6; // start mid-flow so the first paint already shows clean panels
+    let visible = true;
+
+    function readColors() {
+      const cs = getComputedStyle(document.documentElement);
+      const v = (name: string) => cs.getPropertyValue(name).trim();
+      return { dots: v('--scan-dots'), opacity: parseFloat(v('--scan-opacity')) || 1 };
+    }
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = canvas.clientWidth;
+      h = canvas.clientHeight;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
+      car = createCarousel(w, h);
+    }
+
+    function draw() {
+      ctx!.clearRect(0, 0, w, h);
+      ctx!.fillStyle = colors.dots;
+      ctx!.globalAlpha = colors.opacity;
+      ctx!.beginPath();
+      for (const d of car.frame(t)) {
+        ctx!.moveTo(d.x + d.r, d.y);
+        ctx!.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+      }
+      ctx!.fill();
+      ctx!.globalAlpha = 1;
+    }
+
+    function loop(now: number) {
+      raf = requestAnimationFrame(loop);
+      if (last && now - last < 30) return; // ~30 fps is plenty and saves battery
+      if (last) t += Math.min(0.1, (now - last) / 1000);
+      last = now;
+      draw();
+    }
+
+    function play() {
+      if (!raf && visible && !document.hidden && !reduced) {
+        last = 0;
+        raf = requestAnimationFrame(loop);
+      }
+    }
+
+    function pause() {
+      cancelAnimationFrame(raf);
+      raf = 0;
+    }
+
+    // Build the off-screen panels when the browser is idle, one per callback
+    const idle = window.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 200));
+    let warmCar: typeof car | null = null;
+    function warmup() {
+      if (warmCar !== car) return; // a resize replaced the carousel
+      if (car.warm()) idle(warmup);
+    }
+
+    resize();
+    draw();
+    play();
+    warmCar = car;
+    idle(warmup);
+
+    const ro = new ResizeObserver(() => {
+      if (canvas.clientWidth === w && canvas.clientHeight === h) return;
+      resize();
+      draw();
+      warmCar = car;
+      idle(warmup);
+    });
+    ro.observe(canvas);
+
+    const io = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      visible ? play() : pause();
+    });
+    io.observe(canvas);
+
+    const onVisibility = () => (document.hidden ? pause() : play());
+    document.addEventListener('visibilitychange', onVisibility);
+
+    const mo = new MutationObserver(() => {
+      colors = readColors();
+      if (!raf) draw();
+    });
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+    return () => {
+      pause();
+      ro.disconnect();
+      io.disconnect();
+      mo.disconnect();
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }
+
+  // Works with Astro's ClientRouter: init on every page load, clean up before swap
+  document.addEventListener('astro:page-load', () => {
+    stop?.();
+    const canvas = document.querySelector<HTMLCanvasElement>('[data-hero-scan]');
+    stop = canvas ? start(canvas) : null;
+  });
+  document.addEventListener('astro:before-swap', () => {
+    stop?.();
+    stop = null;
+  });
+</script>
