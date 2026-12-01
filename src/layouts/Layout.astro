@@ -95,6 +95,7 @@ const fullTitle =
           },
           { threshold: 0.06 }
         );
+        document.documentElement.classList.add('reveal-ready');
         els.forEach((el) => observer.observe(el));
       }
 

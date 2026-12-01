@@ -178,7 +178,7 @@
     },
     {
       "year": "2024",
-      "venue": "Medical Image Analysis",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
       "title": "Fuzzy Attention Neural Network to Tackle Discontinuity in Airway Segmentation",
       "authors": "Y. Nan, J. Del Ser, Z. Tang, P. Tang, X. Xing, Y. Fang, F. Herrera, W. Pedrycz, S. Walsh, G. Yang",
       "href": "https://ieeexplore.ieee.org/document/10129972"
@@ -208,14 +208,14 @@
       "year": "2022",
       "venue": "Medical Physics (Cover Article)",
       "title": "Physiologically Personalized Coronary Blood Flow Model to Improve the Estimation of Noninvasive Fractional Flow Reserve",
-      "authors": "Y. Zhang, G. Yang, et al.",
+      "authors": "X. Liu, C. Xu, S. Rao, Y. Zhang, D. Ghista, Z. Gao, G. Yang",
       "href": "https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.15363"
     },
     {
       "year": "2019",
       "venue": "Radiology",
-      "title": "Deep Learning for Detection of Myocardial Scar Tissue (Goodbye to Gadolinium?)",
-      "authors": "G. Yang, et al.",
+      "title": "Deep Learning for Diagnosis of Chronic Myocardial Infarction on Nonenhanced Cardiac Cine MRI",
+      "authors": "N. Zhang, G. Yang, Z. Gao, C. Xu, Y. Zhang, R. Shi, J. Keegan, L. Xu, H. Zhang, Z. Fan, D. Firmin",
       "href": "https://pubs.rsna.org/doi/full/10.1148/radiol.2019182304"
     },
     {

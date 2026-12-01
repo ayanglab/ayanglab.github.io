@@ -40,7 +40,7 @@ import pubData from '../data/publications.json';
     </div>
 
     <!-- VISUAL SHOWCASES -->
-    <div class="mt-24">
+    <div id="showcase-anchor" class="mt-24 scroll-mt-24">
       <h3 class="font-mono text-[13px] text-[var(--accent)]">Visual showcases</h3>
       <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
         {pubData.showcases.map((s) => (
@@ -54,7 +54,7 @@ import pubData from '../data/publications.json';
     </div>
 
     <!-- FUNDED PROJECTS (Clean structured grant cards) -->
-    <div class="mt-24">
+    <div id="projects-anchor" class="mt-24 scroll-mt-24">
       <SectionHeader
         eyebrow="Funded grants"
         title="Major research projects and consortia"
@@ -103,7 +103,7 @@ import pubData from '../data/publications.json';
     </div>
 
     <!-- TEACHING -->
-    <div class="mt-24">
+    <div id="teaching-anchor" class="mt-24 scroll-mt-24">
       <SectionHeader
         eyebrow="Teaching"
         title="Courses at Imperial College London"

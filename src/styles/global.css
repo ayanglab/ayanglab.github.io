@@ -143,7 +143,7 @@ a.ed-card:hover,
 .btn-primary:hover {
   background-color: var(--btn-primary-hover);
   border-color: var(--btn-primary-hover);
-  color: #ffffff;
+  color: var(--btn-primary-ink);
 }
 
 .btn-primary:active {
@@ -220,15 +220,14 @@ a.ed-card:hover,
 }
 
 /* Quiet entrance */
-.reveal {
+/* Hidden entrance state only once the observer is running, so content stays visible without JS */
+html.reveal-ready .reveal:not(.is-visible) {
   opacity: 0;
   transform: translateY(12px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+.reveal {
+  transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
 /* BibBase adaptive theming (Light & Dark) */

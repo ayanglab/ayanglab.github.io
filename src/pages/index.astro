@@ -41,6 +41,21 @@ const latestNews = newsData.tweets.slice(0, 3);
 ---
 
 <Layout title="Home">
+  <!-- Old single-page site linked to /#<section>-anchor; send those to the new pages -->
+  <script is:inline>
+    (function () {
+      var map = {
+        'team-anchor': 'team/',
+        'publications-anchor': 'publications/',
+        'news-anchor': 'news/',
+        'showcase-anchor': 'research/#showcase-anchor',
+        'projects-anchor': 'research/#projects-anchor',
+        'teaching-anchor': 'research/#teaching-anchor',
+      };
+      var target = map[location.hash.slice(1)];
+      if (target) location.replace(target);
+    })();
+  </script>
   <!-- HERO: Single calm editorial screen -->
   <section class="border-b border-[var(--line)]">
     <div class="wrap py-16 lg:py-24">
@@ -130,7 +145,7 @@ const latestNews = newsData.tweets.slice(0, 3);
   </section>
 
   <!-- FEATURED HIGHLIGHTS -->
-  <section class="reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+  <section id="highlights-anchor" class="scroll-mt-[72px] reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
     <div class="wrap">
       <SectionHeader
         eyebrow="Selected work"
@@ -215,7 +230,7 @@ const latestNews = newsData.tweets.slice(0, 3);
   </section>
 
   <!-- FUNDERS (Real full-color logos on clean neutral plates) -->
-  <section class="reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+  <section id="funders-anchor" class="scroll-mt-[72px] reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
     <div class="wrap">
       <SectionHeader
         eyebrow="Support"
