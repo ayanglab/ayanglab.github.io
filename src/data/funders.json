@@ -1,0 +1,82 @@
+[
+  {
+    "name": "UKRI-Logo_Horiz-RGB",
+    "image": "/img/UKRI-Logo_Horiz-RGB.webp",
+    "href": ""
+  },
+  {
+    "name": "European_Research_Council_logo",
+    "image": "/img/European_Research_Council_logo.svg",
+    "href": ""
+  },
+  {
+    "name": "EU-H2020-logo",
+    "image": "/img/EU-H2020-logo.webp",
+    "href": ""
+  },
+  {
+    "name": "imi_logo",
+    "image": "/img/imi_logo.webp",
+    "href": ""
+  },
+  {
+    "name": "BHF-logo",
+    "image": "/img/BHF-logo.webp",
+    "href": ""
+  },
+  {
+    "name": "IIAT",
+    "image": "/img/IIAT.svg",
+    "href": ""
+  },
+  {
+    "name": "Boehringer_Ingelheim_Logo.svg",
+    "image": "/img/Boehringer_Ingelheim_Logo.svg.webp",
+    "href": ""
+  },
+  {
+    "name": "Animal_Free",
+    "image": "/img/Animal_Free.webp",
+    "href": ""
+  },
+  {
+    "name": "MRC2",
+    "image": "/img/MRC2.webp",
+    "href": ""
+  },
+  {
+    "name": "Nvidia2",
+    "image": "/img/Nvidia2.webp",
+    "href": ""
+  },
+  {
+    "name": "MSIT",
+    "image": "/img/MSIT.webp",
+    "href": ""
+  },
+  {
+    "name": "NRF",
+    "image": "/img/NRF.webp",
+    "href": ""
+  },
+  {
+    "name": "NTU_Logo",
+    "image": "/img/NTU_Logo.webp",
+    "href": ""
+  },
+  {
+    "name": "The_Royal_Society_logo",
+    "image": "/img/The_Royal_Society_logo.webp",
+    "href": ""
+  },
+  {
+    "name": "IC_BRC",
+    "image": "/img/IC_BRC.webp",
+    "href": ""
+  },
+  {
+    "name": "WL",
+    "image": "/img/WL.webp",
+    "href": ""
+  }
+]

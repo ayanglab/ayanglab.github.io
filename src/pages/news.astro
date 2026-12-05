@@ -1,0 +1,72 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import newsData from '../data/news.json';
+---
+
+<Layout title="News" description="Latest updates, awards, conference announcements, and video talks from A Yang Lab.">
+  <section class="wrap py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="News and media"
+      title="Milestones, awards, and talks"
+      description="Recent publications, student awards, and keynote presentations from A Yang Lab."
+      actionHref="https://twitter.com/gyangMedIA"
+      actionLabel="Follow @gyangMedIA ↗"
+    />
+
+    <!-- FEATURED ANNOUNCEMENT -->
+    <div class="mt-12 border border-[var(--line-strong)] rounded-[var(--radius-sm)] bg-[var(--bg-alt)] p-8">
+      <p class="font-mono text-[13px] text-[var(--accent)]">Conference leadership · April 8–11, 2026 · London</p>
+      <h3 class="font-display mt-2 text-[28px] font-medium text-[var(--ink)]">
+        IEEE 23rd International Symposium on Biomedical Imaging (IEEE ISBI 2026)
+      </h3>
+      <p class="mt-2 text-[16px] text-[var(--muted)]">
+        Dr. Guang Yang serves as General Chair of IEEE ISBI 2026 in London, UK.
+      </p>
+      <a href="https://biomedicalimaging.org/2026/" target="_blank" rel="noreferrer" class="ed-link mt-4 inline-block text-[15px]">
+        Visit ISBI 2026 website ↗
+      </a>
+    </div>
+
+    <!-- VIDEO TALKS -->
+    <div class="mt-20">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Talks and introductions</h3>
+      <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {newsData.videos.map((v) => (
+          <div class="ed-card p-4">
+            <div class="aspect-video overflow-hidden border border-[var(--line)] bg-black">
+              <iframe
+                src={v.embedUrl}
+                title={v.title}
+                loading="lazy"
+                class="h-full w-full"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="mt-4 text-[16px] font-medium text-[var(--ink)]">{v.title}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- EDITORIAL NEWS LEDGER -->
+    <div class="mt-20">
+      <h3 class="font-mono text-[13px] text-[var(--accent)]">Lab highlights</h3>
+      <div class="mt-6 divide-y divide-[var(--line)] border-t border-b border-[var(--line)]">
+        {newsData.tweets.map((t) => (
+          <a
+            href={t.url}
+            target="_blank"
+            rel="noreferrer"
+            class="group grid grid-cols-1 gap-3 py-6 transition-colors hover:bg-[var(--bg-alt)] md:grid-cols-12 md:items-baseline md:px-4"
+          >
+            <span class="font-mono text-[13px] text-[var(--muted)] md:col-span-3">{t.date}</span>
+            <p class="text-[16px] leading-relaxed text-[var(--ink)] md:col-span-8">{t.text}</p>
+            <span class="font-mono text-[13px] text-[var(--accent)] md:col-span-1 md:text-right">Post ↗</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

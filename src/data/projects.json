@@ -1,0 +1,167 @@
+[
+  {
+    "funder": "ERC Horizon 2020",
+    "grantId": "H2020-SC1-FA-DTS-2019-1 · 952172",
+    "title": "CHAIMELEON — Accelerating the Lab to Market Transition of AI Tools for Cancer Management",
+    "tags": ["Cancer Imaging", "Artificial Intelligence", "Decentralised Data Lake"],
+    "award": "€8,784,038.75 (Imperial fEC: £567,126.73)",
+    "period": "2020–2025 (Extended)",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/20200547%20Logo%20Chaimeleon%20DEF.webp",
+    "href": "https://chaimeleon.eu/"
+  },
+  {
+    "funder": "UKRI Future Leaders Fellowship (Phase I)",
+    "grantId": "MR/V023799/1",
+    "title": "Smart Imaging Lab — Physics-Informed Fast Cardiac MRI & Super-Resolution",
+    "tags": ["Smart Imaging", "Super-Resolution", "Multimodal Data Analysis", "Cardiac MRI"],
+    "award": "£1,707,214.21 (fEC)",
+    "period": "2021–2025",
+    "role": "Sole PI: Dr. Guang Yang",
+    "image": "/img/SmartImagingLab6T.webp",
+    "href": ""
+  },
+  {
+    "funder": "UKRI MRC Future Leaders Fellowship (Phase II)",
+    "grantId": "UKRI2738",
+    "title": "Multimodal Fast Imaging, Generative AI & Foundation Models",
+    "tags": ["Multimodal Fast Imaging", "Generative AI", "Foundation Models"],
+    "award": "£859,083.09 (fEC)",
+    "period": "2026–2029",
+    "role": "Sole PI: Dr. Guang Yang",
+    "image": "/img/MRC.webp",
+    "href": ""
+  },
+  {
+    "funder": "IMI / Horizon 2020",
+    "grantId": "H2020-JTI-IMI2 · 101005122",
+    "title": "DRAGON — Rapid and Accurate Diagnosis of COVID-19 via Federated Learning",
+    "tags": ["COVID-19 Research", "Data Harmonisation", "Federated Learning"],
+    "award": "€11,381,970.00 (Imperial fEC: £1,156,258.91)",
+    "period": "2020–2025 (Extended)",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/Dragon_logo_v_final.webp",
+    "href": "https://europeanlung.org/dragon/"
+  },
+  {
+    "funder": "Wellcome Leap",
+    "grantId": "Dynamic Resilience",
+    "title": "Multimodal Big Data Cohort Analysis for Delirium & Resilience",
+    "tags": ["Delirium", "Big Data", "Cohort Analysis", "Multimodal Data Analysis"],
+    "award": "$5,358,752 (Imperial fEC: £1,393,897.34)",
+    "period": "2023–2026",
+    "role": "Co-PI: Dr. Guang Yang",
+    "image": "/img/DR.webp",
+    "href": "https://wellcomeleap.org/dr/program/"
+  },
+  {
+    "funder": "Medical Research Council (MRC)",
+    "grantId": "MRC Research Grant",
+    "title": "AI-Empowered Organoid Platform for Cell Imaging",
+    "tags": ["Cell Imaging", "Generative AI", "Foundation Models"],
+    "award": "£1,200,447.76 (Imperial fEC: £1,080,470.00)",
+    "period": "2025–2028",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/MRC.webp",
+    "href": ""
+  },
+  {
+    "funder": "Boehringer Ingelheim",
+    "grantId": "Industry Collaboration",
+    "title": "Data Synthesis, Prognosis Prediction & Multifactorial Analysis",
+    "tags": ["Data Synthesis", "COVID-19 Research", "Prognosis Prediction", "Multifactorial Analysis"],
+    "award": "£1,339,284.44 (fEC)",
+    "period": "2021–2024 (Extended)",
+    "role": "Co-PI: Dr. Guang Yang",
+    "image": "/img/Boehringer_Ingelheim_Logo.svg.webp",
+    "href": ""
+  },
+  {
+    "funder": "British Heart Foundation (BHF)",
+    "grantId": "PG/16/78/32402",
+    "title": "LGE MRI Segmentation, Domain Adaptation & GAN-Based Reconstruction",
+    "tags": ["LGE MRI", "Segmentation", "Domain Adaptation", "GAN Reconstruction"],
+    "award": "£356,950.61 (fEC)",
+    "period": "2017–2020",
+    "role": "Co-PI: Dr. Guang Yang",
+    "image": "/img/BHF-logo.webp",
+    "href": ""
+  },
+  {
+    "funder": "Imperial College Healthcare NHS Trust — BRC",
+    "grantId": "NIHR Imperial BRC",
+    "title": "AI-Based Prognosis Models for Progressive Lung Fibrosis Using Multimodal Data",
+    "tags": ["Lung Fibrosis", "Prognosis Models", "Multimodal Data"],
+    "award": "£108,769.27 (fEC)",
+    "period": "2022",
+    "role": "Co-PI: Dr. Guang Yang",
+    "image": "/img/IC_BRC.webp",
+    "href": ""
+  },
+  {
+    "funder": "UKRI MRC · MSIT · NRF Korea",
+    "grantId": "UK–Korea Joint Grant",
+    "title": "Fully Automatic Segmentation and Assessment of Atrial Scars for Atrial Fibrillation Using LGE MRI",
+    "tags": ["Atrial Fibrillation", "LGE MRI", "Multicentre Validation"],
+    "award": "£53,718.00 (fEC)",
+    "period": "2021–2023 (Extended)",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/NRF.webp",
+    "href": ""
+  },
+  {
+    "funder": "The Royal Society",
+    "grantId": "Research Grant",
+    "title": "4D-CINENet: Attentive Generative Adversarial Network Based Fast 4D Whole Heart CINE MRI",
+    "tags": ["4D CINE MRI", "Fast Imaging", "Generative AI"],
+    "award": "£44,909.20 (fEC)",
+    "period": "2022–2025 (Extended)",
+    "role": "Sole PI: Dr. Guang Yang",
+    "image": "/img/The_Royal_Society_logo.webp",
+    "href": ""
+  },
+  {
+    "funder": "British Heart Foundation (BHF)",
+    "grantId": "TG/18/5/34111",
+    "title": "Synthesis, Segmentation, Fast Imaging & Velocity Mapping",
+    "tags": ["Synthesis", "Segmentation", "Fast Imaging", "Velocity Mapping"],
+    "award": "£27,617.00",
+    "period": "2021–2022",
+    "role": "Co-PI: Dr. Guang Yang",
+    "image": "/img/BHF-logo.webp",
+    "href": ""
+  },
+  {
+    "funder": "Imperial–NTU Collaboration Fund",
+    "grantId": "International Seed Fund",
+    "title": "Novel Noise Disentanglement Using Flow-Based Joint Image and Noise Modelling for Cardiovascular MR",
+    "tags": ["Flow-Based Models", "Denoising", "Cardiovascular MR"],
+    "award": "£13,000.00 (fEC)",
+    "period": "2022–2023",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/NTU_Logo.webp",
+    "href": ""
+  },
+  {
+    "funder": "Multicentre Clinical Study",
+    "grantId": "LGE CMR Consortium",
+    "title": "Multicentre Validation for Detection and Classification in LGE CMR Data Analysis",
+    "tags": ["Multicentre Validation", "Detection & Classification", "LGE CMR"],
+    "award": "£53,718.00 (fEC)",
+    "period": "2021–2022",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/ICL.webp",
+    "href": ""
+  },
+  {
+    "funder": "Cardiac Imaging Research",
+    "grantId": "Multi-Year Seed Awards",
+    "title": "Data Harmonisation, Whole Heart Segmentation & Motion Abnormality Detection",
+    "tags": ["Data Harmonisation", "Whole Heart Segmentation", "Motion Analysis"],
+    "award": "£7,416.13",
+    "period": "2016, 2017, 2021",
+    "role": "PI: Dr. Guang Yang",
+    "image": "/img/ICL.webp",
+    "href": ""
+  }
+]

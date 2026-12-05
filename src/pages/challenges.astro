@@ -1,0 +1,121 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+
+const timeline = [
+  { date: '15 May 2023', event: 'Challenge website, registration opening, and training cases released' },
+  { date: '30 May 2023', event: 'Validation cases released' },
+  { date: '30 Jul 2023', event: 'Test phase opening — Docker submissions for offline evaluation' },
+  { date: '15 Aug 2023', event: 'Conference test submissions closed (open-call post-conference submissions remain open)' },
+];
+
+const links = [
+  { label: 'Task 1: Airway Segmentation (CodaLab)', href: 'https://codalab.lisn.upsaclay.fr/competitions/13238' },
+  { label: 'Task 2: Mortality Prediction (CodaLab)', href: 'https://codalab.lisn.upsaclay.fr/competitions/13256' },
+  { label: 'Registration Form (PDF)', href: 'https://github.com/ayanglab/AIIB/blob/main/filestation/registration_form.pdf' },
+  { label: 'Challenge Paper (IEEE)', href: 'https://ieeexplore.ieee.org/document/10129972' },
+];
+
+const organizers = [
+  { name: 'AIIB Challenge', image: '/img/AIIBLogo.webp' },
+  { name: 'Imperial College London', image: '/img/ICL.webp' },
+  { name: 'National Heart and Lung Institute', image: '/img/Logo1.webp' },
+  { name: 'Royal Brompton Hospital', image: '/img/RBH.webp' },
+];
+---
+
+<Layout title="Challenges" description="AIIB2023 — Airway Segmentation and Prognosis in Lung Fibrosis Challenge (MICCAI 2023) organized by A Yang Lab.">
+  <section class="wrap max-w-[1040px] py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="MICCAI 2023 · Open-call benchmark"
+      title="AIIB2023: Airway segmentation and prognosis in lung fibrosis"
+      description="Conquer airway segmentation and mortality prediction from chest CT scans in fibrotic lung disease."
+    />
+
+    <!-- HERO BANNER -->
+    <div class="mt-10 img-frame bg-black">
+      <img src="/img/Banner2.png" alt="AIIB2023 Challenge Banner" class="w-full max-h-[360px] object-cover" />
+    </div>
+
+    <!-- QUICK PARTICIPATION LINKS -->
+    <div class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {links.map((l) => (
+        <a
+          href={l.href}
+          target="_blank"
+          rel="noreferrer"
+          class="ed-card flex items-center justify-between px-4 py-3.5 text-[14px] font-medium text-[var(--ink)] hover:text-[var(--accent)]"
+        >
+          <span>{l.label}</span>
+          <span class="font-mono text-[13px] text-[var(--accent)] ml-2 shrink-0">↗</span>
+        </a>
+      ))}
+    </div>
+
+    <!-- OVERVIEW + POSTER -->
+    <div class="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+      <div class="space-y-8 lg:col-span-7">
+        <div>
+          <h2 class="font-display text-[28px] font-medium text-[var(--ink)]">Overview</h2>
+          <p class="mt-3 text-[16px] leading-relaxed text-[var(--ink-secondary)]">
+            The AIIB2023 Challenge is part of the 26th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI 2023), held in Vancouver, Canada. AIIB2023 operates as an open-call benchmark, welcoming new submissions beyond the conference.
+          </p>
+        </div>
+
+        <div class="border-t border-[var(--line)] pt-8">
+          <h2 class="font-display text-[28px] font-medium text-[var(--ink)]">Motivation</h2>
+          <p class="mt-3 text-[16px] leading-relaxed text-[var(--ink-secondary)]">
+            Lung fibrosis is a severe progressive disease requiring reliable quantitative imaging biomarkers for clinical management. We challenge participants to solve two key CT analysis problems: automatic airway tree segmentation and patient mortality prediction within a fixed observation window.
+          </p>
+        </div>
+
+        <div class="border-t border-[var(--line)] pt-8">
+          <h2 class="font-display text-[28px] font-medium text-[var(--ink)]">Participation</h2>
+          <p class="mt-3 text-[16px] leading-relaxed text-[var(--ink-secondary)]">
+            Teams may participate in Task 1 (Airway Segmentation), Task 2 (Mortality Prediction), or both via CodaLab. To register, please download and sign the official registration form and send the signed copy to{' '}
+            <a href="mailto:aiib23.miccai@gmail.com" class="ed-link">
+              aiib23.miccai@gmail.com
+            </a>
+            , then submit Docker containers via CodaLab for standardised offline evaluation.
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <a href="/img/Poster3.webp" target="_blank" rel="noreferrer" class="group block">
+          <div class="img-frame bg-[var(--bg-alt)] p-2">
+            <img src="/img/Poster3.webp" alt="AIIB2023 Challenge Poster" loading="lazy" class="w-full object-contain" />
+          </div>
+          <p class="mt-2 font-mono text-[12px] text-[var(--muted)] group-hover:text-[var(--accent)]">
+            Open full-resolution poster ↗
+          </p>
+        </a>
+      </div>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="mt-20">
+      <h2 class="font-display text-[28px] font-medium text-[var(--ink)]">Key dates</h2>
+      <div class="mt-6 divide-y divide-[var(--line)] border-t border-b border-[var(--line)]">
+        {timeline.map((item) => (
+          <div class="grid grid-cols-1 gap-2 py-4 sm:grid-cols-12 sm:items-baseline">
+            <span class="font-mono text-[13px] text-[var(--accent)] sm:col-span-3">{item.date}</span>
+            <p class="text-[15px] text-[var(--ink-secondary)] sm:col-span-9">{item.event}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- ORGANIZERS -->
+    <div class="mt-20">
+      <h2 class="font-mono text-[13px] text-[var(--accent)]">Organisers and clinical partners</h2>
+      <div class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {organizers.map((o) => (
+          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-5 py-4">
+            <img src={o.image} alt={o.name} loading="lazy" class="max-h-12 max-w-full object-contain" />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

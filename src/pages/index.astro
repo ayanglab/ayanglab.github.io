@@ -1,0 +1,261 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import HeroScan from '../components/HeroScan.astro';
+import pubData from '../data/publications.json';
+import newsData from '../data/news.json';
+import funders from '../data/funders.json';
+
+const pillars = [
+  {
+    num: '01',
+    title: 'Smart imaging',
+    meta: 'Fast MRI · Reconstruction · Data quality transfer',
+    desc: 'Physics-informed and generative models for accelerated MRI acquisition, super-resolution, and contrast-free clinical imaging.',
+    href: 'https://ieeexplore.ieee.org/abstract/document/8233175/',
+  },
+  {
+    num: '02',
+    title: 'Big data and federated AI',
+    meta: 'Harmonisation · Privacy-preserving · Multimodal',
+    desc: 'Decentralised data lakes, domain adaptation, and trustworthy federated learning across multi-centre clinical cohorts.',
+    href: 'https://www.sciencedirect.com/science/article/pii/S1566253521001597',
+  },
+  {
+    num: '03',
+    title: 'AI in drug discovery',
+    meta: 'Cross-species ML · Ageing · Therapeutics',
+    desc: 'Machine learning workflows identifying novel mitophagy inducers and therapeutic candidates for neurodegenerative and chronic disease.',
+    href: 'https://www.nature.com/articles/s41551-021-00819-5',
+  },
+  {
+    num: '04',
+    title: 'Clinical decision-making',
+    meta: 'Cardiovascular · Lung fibrosis · Oncology',
+    desc: 'Translational prognostic and diagnostic biomarkers bridging quantitative imaging AI with NHS and international clinical practice.',
+    href: 'https://pubs.rsna.org/doi/full/10.1148/radiol.2019182304',
+  },
+];
+
+const highlights = pubData.featuredHighlights.slice(0, 4);
+const latestNews = newsData.tweets.slice(0, 3);
+---
+
+<Layout title="Home">
+  <!-- Old single-page site linked to /#<section>-anchor; send those to the new pages -->
+  <script is:inline>
+    (function () {
+      var map = {
+        'team-anchor': 'team/',
+        'publications-anchor': 'publications/',
+        'news-anchor': 'news/',
+        'showcase-anchor': 'research/#showcase-anchor',
+        'projects-anchor': 'research/#projects-anchor',
+        'teaching-anchor': 'research/#teaching-anchor',
+      };
+      var target = map[location.hash.slice(1)];
+      if (target) location.replace(target);
+    })();
+  </script>
+  <!-- HERO -->
+  <section class="hero-glow relative overflow-hidden">
+    <HeroScan />
+    <div class="wrap relative pb-24 pt-14 lg:pb-32 lg:pt-24">
+      <div class="grid grid-cols-1 items-center lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <p class="eyebrow">Imperial College London · Bioengineering &amp; Imperial-X</p>
+
+          <h1 class="font-display mt-6 text-[46px] font-medium leading-[1.02] text-[var(--ink)] sm:text-[64px] lg:text-[76px] lg:leading-[0.98]">
+            Trustworthy AI for
+            <span class="text-[var(--accent)]">biomedical imaging</span>
+            and clinical care.
+          </h1>
+
+          <div class="mt-8 max-w-[62ch] space-y-4 text-[17px] leading-[1.7] text-[var(--ink-secondary)]">
+            <p>
+              The <strong class="font-semibold text-[var(--ink)]">A Yang Lab (AYL)</strong>, led by Dr.{' '}
+              <a href="https://www.imperial.ac.uk/people/g.yang" target="_blank" rel="noreferrer" class="ed-link">
+                Guang Yang
+              </a>{' '}
+              at Imperial College London (White City Campus), focuses on developing AI-driven techniques for imaging, biomedicine, and biomedical data analysis with a strong emphasis on translational research. Our work spans AI-based data quality transfer, data harmonisation, fast imaging, federated learning, and generative AI — applied to pre-clinical and clinical challenges in ageing, cardiovascular disease, lung disease, and oncology.
+            </p>
+            <p>
+              Collaborating closely with academic, NHS clinical, and industrial partners, AYL operates as an inclusive community of 1 PI, 7 PDRAs, 18 PhD students, and 10+ MRes/MSc researchers that prioritises independent thinking, open communication, mutual mentorship, and work-life balance.
+            </p>
+          </div>
+
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <a href="/research/" class="btn-primary">
+              Explore research →
+            </a>
+            <a href="/team/" class="btn-secondary">
+              Meet the team
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE RESEARCH -->
+  <section class="reveal wrap py-24">
+    <SectionHeader
+      eyebrow="Research focus"
+      title="Four translational pillars"
+      description="Our methods address pre-clinical and clinical problems across ageing, cardiovascular disease, lung fibrosis, and oncology."
+    />
+
+    <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+      {pillars.map((p) => (
+        <article class="ed-card ed-card-interactive group flex flex-col justify-between p-8">
+          <div>
+            <!-- ml-auto (not justify-between) keeps the link right even if a browser extension injects an icon -->
+            <div class="flex items-baseline gap-2 font-mono text-[13px] text-[var(--muted)]">
+              <span>{p.num}</span>
+              <a href={p.href} target="_blank" rel="noreferrer" class="ed-link ml-auto text-[13px]">
+                Key paper ↗
+              </a>
+            </div>
+            <h3 class="font-display mt-4 text-[28px] font-medium leading-tight text-[var(--ink)]">
+              {p.title}
+            </h3>
+            <p class="mt-2 font-mono text-[13px] text-[var(--muted)]">{p.meta}</p>
+            <p class="mt-4 text-[16px] leading-relaxed text-[var(--ink-secondary)]">
+              {p.desc}
+            </p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- FEATURED HIGHLIGHTS -->
+  <section id="highlights-anchor" class="scroll-mt-24 reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+    <div class="wrap">
+      <SectionHeader
+        eyebrow="Selected work"
+        title="Recent breakthroughs and perspectives"
+        description="Featured studies across Nature Biomedical Engineering, Radiology, Proceedings of the IEEE, and MICCAI."
+        actionHref="/publications/"
+        actionLabel="Full publication index →"
+      />
+
+      <div class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        {highlights.map((item) => (
+          <article class="ed-card group flex flex-col overflow-hidden">
+            {item.image && (
+              <div class="img-frame aspect-[16/10] border-0 border-b border-[var(--line)]">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  class="h-full w-full object-cover"
+                />
+              </div>
+            )}
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                {item.subtitle && (
+                  <p class="font-mono text-[13px] text-[var(--accent)]">{item.subtitle}</p>
+                )}
+                <h3 class="font-display mt-2 text-[24px] font-medium leading-snug text-[var(--ink)]">
+                  {item.title}
+                </h3>
+                {item.summary && (
+                  <p class="mt-3 line-clamp-3 text-[15px] leading-relaxed text-[var(--muted)]">
+                    {item.summary}
+                  </p>
+                )}
+              </div>
+              {item.links.length > 0 && (
+                <div class="mt-6 flex flex-wrap gap-5 border-t border-[var(--line)] pt-4 text-[14px]">
+                  {item.links.slice(0, 2).map((l) => (
+                    <a href={l.href} target="_blank" rel="noreferrer" class="ed-link">
+                      {l.label === 'Read More' || l.label.length > 26 ? 'Read publication' : l.label} ↗
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST NEWS (Sakana-style clean editorial ledger) -->
+  <section class="reveal wrap py-24">
+    <SectionHeader
+      eyebrow="Updates"
+      title="News and milestones"
+      actionHref="/news/"
+      actionLabel="All news and talks →"
+    />
+
+    <div class="mt-10 divide-y divide-[var(--line)] border-b border-[var(--line)]">
+      {latestNews.map((item) => (
+        <a
+          href={item.url}
+          target="_blank"
+          rel="noreferrer"
+          class="group grid grid-cols-1 gap-3 py-7 transition-colors hover:bg-[var(--bg-alt)] md:grid-cols-12 md:items-baseline md:px-4"
+        >
+          <span class="font-mono text-[13px] text-[var(--muted)] md:col-span-3">
+            {item.date}
+          </span>
+          <p class="text-[16px] leading-relaxed text-[var(--ink)] md:col-span-8">
+            {item.text}
+          </p>
+          <span class="font-mono text-[13px] text-[var(--accent)] md:col-span-1 md:text-right">
+            Post ↗
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- FUNDERS (Real full-color logos on clean neutral plates) -->
+  <section id="funders-anchor" class="scroll-mt-24 reveal border-t border-[var(--line)] bg-[var(--bg-alt)] py-24">
+    <div class="wrap">
+      <SectionHeader
+        eyebrow="Support"
+        title="Funding agencies and partners"
+      />
+
+      <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {funders.map((f) => (
+          <div class="flex h-24 items-center justify-center border border-[var(--line)] rounded-[var(--radius-sm)] bg-[var(--logo-plate)] px-6 py-4">
+            <img
+              src={f.image}
+              alt={f.name}
+              loading="lazy"
+              class="max-h-12 max-w-full object-contain"
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING BAND: Recruitment -->
+  <section class="reveal wrap pt-24">
+    <div class="feature-card p-10 sm:p-14">
+      <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Open positions · Fall 2026 and fellowships</p>
+          <h2 class="font-display mt-4 text-[34px] font-medium leading-[1.06] sm:text-[46px]">
+            Join our research community at <span class="text-[var(--feature-accent)]">Imperial College London.</span>
+          </h2>
+          <p class="mt-5 text-[16px] leading-relaxed text-[var(--feature-muted)]">
+            We welcome independent PhD applicants, postdoctoral fellows, MRes students, and academic or clinical collaborators. Please read our Lab Values before reaching out.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a href="/join/" class="btn-primary">Application guide →</a>
+          <a href="/values/" class="btn-secondary">Read lab values</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,77 @@
+name: Deploy Astro site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build with Astro
+        env:
+          REPO_OWNER: ${{ github.repository_owner }}
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          if [ "$REPO_OWNER" != "ayanglab" ]; then
+            export SITE_URL="https://${REPO_OWNER}.github.io"
+            export BASE_PATH="/${REPO_NAME}"
+            npm run build
+            rm -f dist/CNAME
+            node -e '
+              const fs = require("fs");
+              const path = require("path");
+              const base = process.env.BASE_PATH;
+              function walk(dir) {
+                for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+                  const full = path.join(dir, entry.name);
+                  if (entry.isDirectory()) walk(full);
+                  else if (entry.name.endsWith(".html")) {
+                    let html = fs.readFileSync(full, "utf8");
+                    const prefix = base.replace(/\/$/, "");
+                    const esc = prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                    html = html.replace(new RegExp(`(href|src)="/(?!${esc.slice(1)}/|/)`, "g"), `$1="${prefix}/`);
+                    html = html.replace(new RegExp(`(url=)/(?!${esc.slice(1)}/|/)`, "g"), `$1${prefix}/`);
+                    fs.writeFileSync(full, html);
+                  }
+                }
+              }
+              walk("dist");
+            '
+          else
+            npm run build
+          fi
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

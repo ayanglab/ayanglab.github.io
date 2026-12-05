@@ -1,0 +1,55 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SectionHeader from '../components/SectionHeader.astro';
+import valuesSections from '../data/values.json';
+
+function linkify(text: string): string {
+  // Escape basic HTML first
+  let safe = text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+
+  // Linkify http(s) URLs
+  safe = safe.replace(
+    /(https?:\/\/[^\s),;]+)/g,
+    '<a href="$1" target="_blank" rel="noreferrer" class="ed-link break-all">$1</a>'
+  );
+
+  // Linkify George S. D. Gordon attribution
+  safe = safe.replace(
+    /George S\. D\. Gordon/g,
+    '<a href="https://www.georgesdgordon.com/?page_id=584" target="_blank" rel="noreferrer" class="ed-link">George S. D. Gordon</a>'
+  );
+
+  return safe;
+}
+---
+
+<Layout title="Lab Values" description="Code of conduct, mentorship philosophy, EDI, mental health, and working culture at A Yang Lab.">
+  <section class="wrap max-w-[960px] py-16 lg:py-20">
+    <SectionHeader
+      eyebrow="Culture and conduct"
+      title="Values of A Yang Lab"
+      description="Professional growth, personal well-being, inclusivity, kindness, integrity, and mutual respect."
+    />
+
+    <div class="mt-12 divide-y divide-[var(--line)] border-b border-[var(--line)]">
+      {valuesSections.map((sec, idx) => (
+        <article class="grid grid-cols-1 gap-4 py-10 md:grid-cols-12">
+          <div class="md:col-span-4">
+            <span class="font-mono text-[13px] text-[var(--muted)]">{String(idx + 1).padStart(2, '0')}</span>
+            <h2 class="font-display mt-1 text-[24px] font-medium leading-snug text-[var(--ink)]">
+              {sec.title}
+            </h2>
+          </div>
+          <div class="space-y-4 text-[16px] leading-[1.7] text-[var(--ink-secondary)] md:col-span-8">
+            {sec.paragraphs.map((p) => (
+              <p set:html={linkify(p)} />
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</Layout>

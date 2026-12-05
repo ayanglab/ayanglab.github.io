@@ -1,0 +1,400 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ===== Semantic Theme Tokens (Light default, Dark switchable) ===== */
+:root,
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-alt: #f7f8fa;
+  --surface: #ffffff;
+  --surface-hover: #f3f5f8;
+  --ink: #111315;
+  --ink-secondary: #343a42;
+  --muted: #5a6270;
+  --line: rgba(17, 19, 21, 0.12);
+  --line-strong: rgba(17, 19, 21, 0.28);
+  --accent: #0e7490;
+  --accent-hover: #155e75;
+  --accent-soft: rgba(14, 116, 144, 0.08);
+  --btn-primary-bg: #111315;
+  --btn-primary-ink: #ffffff;
+  --btn-primary-hover: #0e7490;
+  --logo-plate: #ffffff;
+  --header-bg: rgba(255, 255, 255, 0.82);
+  --scan-dots: #0e7490;
+  --scan-opacity: 0.6;
+  --glow: rgba(34, 184, 207, 0.1);
+  --shadow-soft: 0 10px 30px rgba(17, 19, 21, 0.06);
+  --shadow-lift: 0 24px 60px rgba(17, 19, 21, 0.14);
+  /* Dark feature card / band (dark in both themes) */
+  --feature-bg: #0f1d24;
+  --feature-ink: #f1f3f5;
+  --feature-muted: rgba(241, 243, 245, 0.74);
+  --feature-accent: #67d8e8;
+  --feature-accent-hover: #a5eef7;
+  --feature-on-accent: #0b1a20;
+  --feature-line: rgba(103, 216, 232, 0.24);
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 28px;
+}
+
+[data-theme="dark"] {
+  --bg: #0e1114;
+  --bg-alt: #13171c;
+  --surface: #151a20;
+  --surface-hover: #1b2129;
+  --ink: #f1f3f5;
+  --ink-secondary: #c9d1d9;
+  --muted: #8b95a5;
+  --line: rgba(241, 243, 245, 0.12);
+  --line-strong: rgba(241, 243, 245, 0.28);
+  --accent: #22b8cf;
+  --accent-hover: #3bc9db;
+  --accent-soft: rgba(34, 184, 207, 0.1);
+  --btn-primary-bg: #f1f3f5;
+  --btn-primary-ink: #0e1114;
+  --btn-primary-hover: #22b8cf;
+  --logo-plate: #f8f9fa;
+  --header-bg: rgba(14, 17, 20, 0.8);
+  --scan-dots: #22b8cf;
+  --scan-opacity: 0.5;
+  --glow: rgba(34, 184, 207, 0.08);
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.25);
+  --shadow-lift: 0 24px 60px rgba(0, 0, 0, 0.4);
+  --feature-bg: #142a33;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  :where(a, button, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.03em;
+}
+
+/* Uppercase section label */
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural container — equal left & right edges */
+.wrap {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (min-width: 1024px) {
+  .wrap {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+/* Soft rounded card */
+.ed-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.ed-card:hover,
+.ed-card-interactive:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-2px);
+}
+
+/* Dark feature card / band */
+.feature-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--feature-line);
+  border-radius: var(--radius-lg);
+  background-color: var(--feature-bg);
+  color: var(--feature-ink);
+  box-shadow: var(--shadow-lift);
+}
+
+.feature-card .eyebrow {
+  color: var(--feature-accent);
+}
+
+.feature-card .btn-primary {
+  border-color: var(--feature-accent);
+  background-color: var(--feature-accent);
+  color: var(--feature-on-accent);
+}
+
+.feature-card .btn-primary:hover {
+  border-color: var(--feature-accent-hover);
+  background-color: var(--feature-accent-hover);
+  color: var(--feature-on-accent);
+}
+
+.feature-card .btn-secondary {
+  border-color: var(--feature-line);
+  color: var(--feature-ink);
+}
+
+.feature-card .btn-secondary:hover {
+  border-color: var(--feature-accent);
+  background-color: rgba(103, 216, 232, 0.1);
+  color: var(--feature-accent);
+}
+
+.feature-card .ed-link {
+  color: var(--feature-accent);
+}
+
+/* Unified Button System (44px height) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 22px;
+  border-radius: 12px;
+  border: 1px solid var(--btn-primary-bg);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 10px 24px rgba(17, 19, 21, 0.12);
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
+  color: var(--btn-primary-ink);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 22px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background-color: color-mix(in srgb, var(--surface) 55%, transparent);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.btn-secondary:active {
+  transform: translateY(1px);
+}
+
+/* Underlined editorial text link */
+.ed-link {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0% 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  transition: background-size 0.2s ease, color 0.18s ease;
+  padding-bottom: 2px;
+}
+
+.ed-link:hover {
+  background-size: 100% 1px;
+}
+
+/* Subtle photo zoom inside rounded frame */
+.img-frame {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background-color: var(--bg-alt);
+}
+
+/* White-on-transparent AYL monogram adapts cleanly to Light & Dark */
+[data-theme="light"] .brand-logo {
+  filter: brightness(0);
+}
+
+[data-theme="dark"] .brand-logo {
+  filter: none;
+}
+
+.img-frame img {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .img-frame img,
+.img-frame:hover img {
+  transform: scale(1.025);
+}
+
+/* Quiet entrance */
+/* Hidden entrance state only once the observer is running, so content stays visible without JS */
+html.reveal-ready .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.reveal {
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .img-frame img,
+  .ed-card {
+    transition: none;
+  }
+
+  html.reveal-ready .reveal:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* BibBase adaptive theming (Light & Dark) */
+#bibbase_body,
+.bibbase_group_whole {
+  color: var(--ink-secondary) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 15px !important;
+}
+
+#bibbase_header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--line) !important;
+  padding-bottom: 1rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+#bibbase_header a,
+.bibbase_paper a {
+  color: var(--accent) !important;
+  text-decoration: none !important;
+}
+
+#bibbase_header a:hover,
+.bibbase_paper a:hover {
+  text-decoration: underline !important;
+}
+
+.bibbase_group {
+  background: var(--bg-alt) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.55rem 1rem !important;
+  margin-top: 1.5rem !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.9rem !important;
+}
+
+.bibbase_paper {
+  padding: 0.9rem 0 !important;
+  border-bottom: 1px solid var(--line) !important;
+  line-height: 1.65 !important;
+}
+
+.bibbase_paper_title {
+  color: var(--ink) !important;
+  font-weight: 600 !important;
+}
+
+.bibbase_paper_author {
+  color: var(--muted) !important;
+}
+
+#bibbase_search input,
+.bibbase_search input {
+  background-color: var(--bg) !important;
+  border: 1px solid var(--line-strong) !important;
+  color: var(--ink) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.5rem 0.85rem !important;
+}
+
+/* Soft mint glow behind the home hero */
+.hero-glow {
+  isolation: isolate;
+}
+
+.hero-glow::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 85%;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, var(--glow), transparent 68%);
+  content: "";
+  pointer-events: none;
+}
